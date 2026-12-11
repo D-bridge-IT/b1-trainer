@@ -61,7 +61,7 @@ const TTS = {
       if (from != null && a.currentTime + 0.6 < from) { if (++miss > 3) { a.pause(); fail(); } else try { a.currentTime = from; } catch (e) { /* */ } return; }
       if (to != null && a.currentTime >= to) fin(true);
     };
-    if (a.getAttribute('data-src') !== src) { a.setAttribute('data-src', src); a.preload = 'auto'; a.src = src; }
+    if (a.getAttribute('data-src') !== src) { a.setAttribute('data-src', src); a.preload = 'auto'; a.src = src + '?a=2'; }   // ?a=N: поднять при перезаписи озвучки
     if (a.readyState >= 1) seek();
     a.playbackRate = Math.max(0.85, Math.min(1.15, this.rate / 0.9));
     const p = a.play(); if (p && p.catch) p.catch(e => { if (e && e.name !== 'AbortError') fail(); });
