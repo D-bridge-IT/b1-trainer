@@ -16,7 +16,15 @@ window.TELC.training = {
         { q: 'Der Zug kommt ___ 14:30 Uhr an.', options: ['am', 'um', 'im'], answer: 1, explain: 'Точное время по часам — um: um 14:30 Uhr. am — дни и части суток, im — месяцы и времена года.' },
         { q: 'Stell bitte die Flaschen ___ den Kühlschrank!', options: ['in', 'im', 'bei'], answer: 0, explain: 'stellen — «Wohin?», значит in + Akkusativ: in den Kühlschrank. im = in dem (Dativ) отвечает на вопрос «Wo?».' },
         { q: 'Meine Tochter ist ___ ihrer Freundin und kommt erst am Abend zurück.', options: ['zu', 'nach', 'bei'], answer: 2, explain: 'Нахождение у человека — bei + Dativ: bei ihrer Freundin. zu используется при движении: Sie geht zu ihrer Freundin.' },
-        { q: 'Das Geschenk ist ___ meinen Bruder.', options: ['mit', 'für', 'von'], answer: 1, explain: 'für требует Akkusativ: für meinen Bruder. После mit и von был бы Dativ: meinem Bruder.' }
+        { q: 'Das Geschenk ist ___ meinen Bruder.', options: ['mit', 'für', 'von'], answer: 1, explain: 'für требует Akkusativ: für meinen Bruder. После mit и von был бы Dativ: meinem Bruder.' },
+        { q: 'Am Sonntag fliegen wir aus dem Urlaub ___ Deutschland zurück.', options: ['in', 'zu', 'nach'], answer: 2, explain: 'Страны и города без артикля употребляются с «nach»: «nach Deutschland». «in» + Akkusativ нужен только для стран с артиклем («in die Schweiz»).' },
+        { q: 'Ich habe Zahnschmerzen und muss heute noch ___ Zahnarzt gehen.', options: ['zum', 'beim', 'nach'], answer: 0, explain: 'Движение к человеку — «zu» + Dativ: «zum Zahnarzt gehen». «beim Zahnarzt» отвечает на вопрос «Wo?» (я у врача).' },
+        { q: 'Zur Arbeit fahre ich jeden Tag mit ___ Straßenbahn.', options: ['die', 'der', 'den'], answer: 1, explain: '«mit» всегда требует Dativ: «die Straßenbahn» → «mit der Straßenbahn».' },
+        { q: '___ nächstem Monat arbeite ich in einer anderen Abteilung.', options: ['Seit', 'Ab', 'Um'], answer: 1, explain: '«ab» + Dativ обозначает начало в будущем («начиная с»). «seit» используется только для того, что началось в прошлом.' },
+        { q: 'Ohne ___ Ausweis können Sie das Paket leider nicht abholen.', options: ['Ihren', 'Ihrem', 'Ihr'], answer: 0, explain: '«ohne» всегда требует Akkusativ: «der Ausweis» → «ohne Ihren Ausweis».' },
+        { q: '___ der Arbeitszeit dürfen wir keine privaten Telefonate führen.', options: ['Seit', 'Bei', 'Während'], answer: 2, explain: '«während» + Genitiv — «во время, в течение»: «während der Arbeitszeit».' },
+        { q: 'Die Apotheke befindet sich zwischen ___ Bäckerei und der Post.', options: ['die', 'den', 'der'], answer: 2, explain: '«sich befinden» отвечает на вопрос «Wo?», поэтому после «zwischen» стоит Dativ: «die Bäckerei» → «zwischen der Bäckerei».' },
+        { q: 'Im Urlaub waren wir zwei Wochen ___ Meer.', options: ['ans', 'am', 'zum'], answer: 1, explain: 'Место у воды — «an» + Dativ («Wo?»): «am Meer». «ans Meer» (Akkusativ) отвечает на вопрос «Wohin?»: «Wir fahren ans Meer».' }
       ]
     },
     {
@@ -34,7 +42,15 @@ window.TELC.training = {
         { q: 'Ob wir grillen können, hängt ___ Wetter ab.', options: ['vom', 'am', 'zum'], answer: 0, explain: 'abhängen von + Dativ — «зависеть от»: von dem = vom Wetter.' },
         { q: 'Ich möchte mich ___ Ihnen für die schnelle Hilfe bedanken.', options: ['an', 'zu', 'bei'], answer: 2, explain: 'sich bedanken bei + Dativ (кого благодарят) für + Akkusativ (за что).' },
         { q: 'Kümmerst du dich bitte ___ die Getränke für die Party?', options: ['für', 'um', 'über'], answer: 1, explain: 'sich kümmern um + Akkusativ — «заботиться о чём-то, заниматься чем-то».' },
-        { q: 'Viele Menschen leiden ___ Stress bei der Arbeit.', options: ['unter', 'von', 'über'], answer: 0, explain: 'leiden unter + Dativ — «страдать от (стресса, шума, жары)».' }
+        { q: 'Viele Menschen leiden ___ Stress bei der Arbeit.', options: ['unter', 'von', 'über'], answer: 0, explain: 'leiden unter + Dativ — «страдать от (стресса, шума, жары)».' },
+        { q: 'Wir warten schon seit zwanzig Minuten ___ den Bus.', options: ['für', 'auf', 'an'], answer: 1, explain: '«warten auf» + Akkusativ — «ждать кого-то/что-то». Предлог «für» здесь — типичная ошибка.' },
+        { q: 'Danke für das Paket! Ich habe mich sehr ___ das schöne Geschenk gefreut.', options: ['über', 'auf', 'für'], answer: 0, explain: '«sich freuen über» + Akkusativ — радоваться тому, что уже произошло или получено. «sich freuen auf» — ждать с радостью того, что ещё впереди.' },
+        { q: 'Bitte denk ___ den Termin beim Bürgeramt morgen um neun!', options: ['an', 'über', 'von'], answer: 0, explain: '«denken an» + Akkusativ — «помнить, думать о чём-то».' },
+        { q: 'Ich habe gestern Abend lange ___ meiner Mutter telefoniert.', options: ['zu', 'an', 'mit'], answer: 2, explain: '«telefonieren mit» + Dativ — «говорить по телефону с кем-то» (как и «sprechen mit»).' },
+        { q: 'Viele Patienten haben Angst ___ dem Zahnarzt.', options: ['von', 'für', 'vor'], answer: 2, explain: '«Angst haben vor» + Dativ — «бояться кого-то/чего-то».' },
+        { q: 'Mein Sohn träumt ___ einer Reise nach Amerika.', options: ['über', 'von', 'an'], answer: 1, explain: '«träumen von» + Dativ — «мечтать о чём-то».' },
+        { q: 'Entschuldigung, darf ich Sie ___ einen Gefallen bitten?', options: ['für', 'nach', 'um'], answer: 2, explain: '«bitten um» + Akkusativ — «просить о чём-то». Не путать с «fragen nach» — «спрашивать о чём-то».' },
+        { q: 'Die Eltern sind sehr stolz ___ ihre Tochter, weil sie die Ausbildung geschafft hat.', options: ['auf', 'über', 'für'], answer: 0, explain: 'Прилагательное «stolz» употребляется с «auf» + Akkusativ: «stolz auf ihre Tochter» — «гордиться кем-то».' }
       ]
     },
     {
@@ -52,7 +68,15 @@ window.TELC.training = {
         { q: 'Sie spricht schon gut Deutsch, ___ sie erst seit einem Jahr hier lebt.', options: ['obwohl', 'trotzdem', 'deshalb'], answer: 0, explain: 'Глагол lebt в конце — придаточное с obwohl. После trotzdem и deshalb глагол стоял бы на втором месте.' },
         { q: 'Ich habe meinen Schlüssel vergessen. ___ konnte ich die Tür nicht öffnen.', options: ['Weil', 'Denn', 'Deswegen'], answer: 2, explain: 'deswegen = deshalb («поэтому»), стоит на первом месте, за ним глагол konnte.' },
         { q: 'Warum lernst du Deutsch? – ___ ich in Deutschland arbeiten möchte.', options: ['Denn', 'Weil', 'Deshalb'], answer: 1, explain: 'На вопрос «Warum?» отвечают придаточным с weil: глагол möchte стоит в конце.' },
-        { q: 'Das Restaurant ist ziemlich teuer. ___ ist es jeden Abend voll.', options: ['Trotzdem', 'Obwohl', 'Weil'], answer: 0, explain: 'После пропуска сразу глагол ist — значит, нужно наречие trotzdem. Obwohl и weil требуют глагола в конце.' }
+        { q: 'Das Restaurant ist ziemlich teuer. ___ ist es jeden Abend voll.', options: ['Trotzdem', 'Obwohl', 'Weil'], answer: 0, explain: 'После пропуска сразу глагол ist — значит, нужно наречие trotzdem. Obwohl и weil требуют глагола в конце.' },
+        { q: 'Ich bin müde, weil ich heute sehr früh ___.', options: ['bin aufgestanden', 'aufgestanden habe', 'aufgestanden bin'], answer: 2, explain: 'После «weil» спрягаемый глагол стоит в самом конце, после Partizip II: «aufgestanden bin». «aufstehen» образует Perfekt с «sein».' },
+        { q: 'Die Miete ist zu hoch, deshalb ___.', options: ['wir suchen eine billigere Wohnung', 'suchen wir eine billigere Wohnung', 'wir eine billigere Wohnung suchen'], answer: 1, explain: '«deshalb» занимает первое место в предложении, поэтому сразу за ним идёт глагол, а потом подлежащее: «deshalb suchen wir …».' },
+        { q: 'Wir müssen uns beeilen, denn ___.', options: ['der Zug fährt in zehn Minuten', 'der Zug in zehn Minuten fährt', 'fährt der Zug in zehn Minuten'], answer: 0, explain: '«denn» не занимает места в предложении: после него обычный порядок слов главного предложения — подлежащее, затем глагол.' },
+        { q: 'Wir konnten nicht grillen, ___ es den ganzen Tag geregnet hat.', options: ['denn', 'darum', 'da'], answer: 2, explain: 'Глагол «hat» стоит в конце — это придаточное причины, его вводит «da» (= «weil»). После «denn» было бы «es hat … geregnet», после «darum» сразу шёл бы глагол.' },
+        { q: 'Mein Mann geht heute zur Arbeit, ___ er hohes Fieber hat.', options: ['weil', 'obwohl', 'da'], answer: 1, explain: 'Температура — не причина идти на работу, а препятствие, поэтому нужен уступительный союз «obwohl» («хотя»). «weil» и «da» называют причину.' },
+        { q: 'Die Wohnung liegt direkt am Bahnhof, ___ ist sie ziemlich laut.', options: ['deshalb', 'trotzdem', 'obwohl'], answer: 0, explain: 'Шум — логичное следствие, поэтому «deshalb» («поэтому»). «trotzdem» выражает неожиданный результат, а после «obwohl» глагол стоял бы в конце.' },
+        { q: 'Obwohl das Hotel teuer war, ___.', options: ['wir waren nicht zufrieden', 'waren wir nicht zufrieden', 'wir nicht zufrieden waren'], answer: 1, explain: 'Если придаточное стоит перед главным, оно занимает первое место, и главное предложение начинается с глагола: «Obwohl …, waren wir …».' },
+        { q: 'Der Arzt hat ihm Ruhe empfohlen. Er geht ___ jeden Tag ins Büro.', options: ['trotzdem', 'obwohl', 'denn'], answer: 0, explain: '«trotzdem» — наречие, оно может стоять не только в начале, но и после глагола: «Er geht trotzdem …». Союзы «obwohl» и «denn» внутри предложения стоять не могут.' }
       ]
     },
     {
@@ -70,7 +94,15 @@ window.TELC.training = {
         { q: '___ wir gegessen hatten, gingen wir spazieren.', options: ['Nachdem', 'Danach', 'Nach'], answer: 0, explain: 'nachdem — союз «после того как», вводит придаточное (часто в Plusquamperfekt). Nach — предлог, danach — наречие.' },
         { q: '___ ich koche, hört mein Mann Radio.', options: ['Dabei', 'Wegen', 'Während'], answer: 2, explain: 'während — «в то время как, пока»: два действия происходят одновременно.' },
         { q: 'Es freut mich, ___ du die Prüfung bestanden hast.', options: ['ob', 'dass', 'damit'], answer: 1, explain: 'После выражений чувств (es freut mich, ich bin froh) употребляется dass — «что».' },
-        { q: '___ es morgen regnet, bleiben wir zu Hause.', options: ['Wenn', 'Als', 'Ob'], answer: 0, explain: 'Условие в настоящем или будущем — wenn («если»). Als относится только к прошлому.' }
+        { q: '___ es morgen regnet, bleiben wir zu Hause.', options: ['Wenn', 'Als', 'Ob'], answer: 0, explain: 'Условие в настоящем или будущем — wenn («если»). Als относится только к прошлому.' },
+        { q: 'Weißt du, ___ der Elternabend beginnt? – Um 19 Uhr.', options: ['ob', 'wenn', 'wann'], answer: 2, explain: 'Косвенный вопрос о времени вводится вопросительным словом «wann». «wenn» — союз («если, когда»), а на вопрос с «ob» отвечают «да» или «нет».' },
+        { q: 'Sie macht einen Sprachkurs, um schneller eine Arbeit ___.', options: ['finden', 'zu finden', 'findet'], answer: 1, explain: 'В конструкции «um … zu» в конце стоит «zu» + Infinitiv: «um … zu finden».' },
+        { q: 'Ich gebe dir meine Nummer, damit du mich ___.', options: ['anrufen kannst', 'kannst anrufen', 'anzurufen'], answer: 0, explain: '«damit» вводит полное придаточное с подлежащим: спрягаемый глагол стоит в конце — «anrufen kannst». Инфинитив с «zu» возможен только после «um».' },
+        { q: 'Du musst den Antrag unterschreiben, ___ du ihn abgibst.', options: ['bevor', 'nachdem', 'während'], answer: 0, explain: 'Сначала подписать, потом сдать: «bevor» — «прежде чем». «nachdem» означало бы обратный порядок действий.' },
+        { q: 'Nachdem ich die Kinder zur Schule ___, fuhr ich zur Arbeit.', options: ['brachte', 'bringe', 'gebracht hatte'], answer: 2, explain: 'Действие в придаточном с «nachdem» произошло раньше: если в главном предложении Präteritum («fuhr»), то в придаточном — Plusquamperfekt («gebracht hatte»).' },
+        { q: 'Ruf mich bitte an, ___ du am Bahnhof ankommst.', options: ['wann', 'wenn', 'als'], answer: 1, explain: 'Русское «когда» о будущем — это «wenn». «wann» употребляется только в прямых и косвенных вопросах, «als» — только о прошлом.' },
+        { q: 'Wie alt warst du, ___ du nach Deutschland gekommen bist?', options: ['als', 'wenn', 'wann'], answer: 0, explain: 'Однократное событие в прошлом (переезд) — «als», в том числе когда придаточное стоит после главного.' },
+        { q: 'Es ist mir egal, ___ wir heute oder morgen einkaufen gehen.', options: ['dass', 'ob', 'wenn'], answer: 1, explain: 'Выбор из двух вариантов («сегодня или завтра») — это косвенный вопрос, его вводит «ob»: «ob … oder …».' }
       ]
     },
     {
@@ -88,7 +120,15 @@ window.TELC.training = {
         { q: 'Die ___ Kinder spielen im Garten.', options: ['kleinen', 'kleine', 'kleiner'], answer: 0, explain: 'Множественное число после определённого артикля: die kleinen Kinder — всегда -en.' },
         { q: 'Meine Schwester sucht eine ___ Arbeit.', options: ['neuen', 'neue', 'neuer'], answer: 1, explain: 'Akkusativ женского рода: eine neue Arbeit — окончание -e.' },
         { q: '___ Frau Schmidt, vielen Dank für Ihre E-Mail.', options: ['Lieber', 'Liebes', 'Liebe'], answer: 2, explain: 'Обращение к женщине: Liebe Frau Schmidt (женский род, Nominativ без артикля). К мужчине — Lieber Herr Schmidt.' },
-        { q: 'Er kam trotz des ___ Wetters pünktlich.', options: ['schlechten', 'schlechtes', 'schlechte'], answer: 0, explain: 'Genitiv после артикля des: всегда -en — trotz des schlechten Wetters.' }
+        { q: 'Er kam trotz des ___ Wetters pünktlich.', options: ['schlechten', 'schlechtes', 'schlechte'], answer: 0, explain: 'Genitiv после артикля des: всегда -en — trotz des schlechten Wetters.' },
+        { q: 'Dr. Weber ist ein sehr ___ Arzt, ich kann ihn dir empfehlen.', options: ['guter', 'guten', 'gute'], answer: 0, explain: 'Nominativ мужского рода после «ein»: артикль не показывает род, поэтому окончание -er берёт прилагательное — «ein guter Arzt».' },
+        { q: 'Unsere ___ Nachbarn sind sehr freundlich.', options: ['neue', 'neuen', 'neuer'], answer: 1, explain: 'Во множественном числе после притяжательных местоимений («unsere», «meine») и «keine» прилагательное всегда получает -en: «unsere neuen Nachbarn».' },
+        { q: 'Wir haben leider kein ___ Zimmer mehr.', options: ['freie', 'freien', 'freies'], answer: 2, explain: 'Akkusativ среднего рода после «kein»: прилагательное показывает род — «kein freies Zimmer» (как после «ein»).' },
+        { q: 'Ich bin mit dem ___ Vermieter sehr zufrieden.', options: ['neuen', 'neuem', 'neue'], answer: 0, explain: 'Dativ после артикля: падеж уже показан артиклем «dem», поэтому прилагательное получает -en — «mit dem neuen Vermieter».' },
+        { q: 'Ich nehme den ___ Pullover, der rote ist mir zu teuer.', options: ['blaue', 'blauer', 'blauen'], answer: 2, explain: 'Akkusativ мужского рода после определённого артикля: «den blauen Pullover» — окончание -en.' },
+        { q: 'Zum Frühstück esse ich gern ___ Brot mit Butter.', options: ['frischer', 'frisches', 'frische'], answer: 1, explain: 'Без артикля прилагательное берёт окончание артикля «das»: «das Brot» → «frisches Brot» (Akkusativ среднего рода).' },
+        { q: 'Wir suchen ___ Mitarbeiter für unser Büro in Köln.', options: ['neue', 'neuen', 'neuer'], answer: 0, explain: 'Множественное число без артикля, Akkusativ: окончание как у артикля «die» — «neue Mitarbeiter».' },
+        { q: 'Hast du am Wochenende etwas ___ gemacht?', options: ['Schöne', 'Schönes', 'Schönen'], answer: 1, explain: 'После «etwas», «nichts», «viel», «wenig» прилагательное пишется с большой буквы и получает окончание -es: «etwas Schönes», «nichts Neues».' }
       ]
     },
     {
@@ -106,7 +146,15 @@ window.TELC.training = {
         { q: 'Das ist die Freundin, ___ Bruder in Berlin studiert.', options: ['deren', 'dessen', 'der'], answer: 0, explain: 'Принадлежность («брат которой»): для женского рода — deren.' },
         { q: 'Die Stadt, in ___ ich geboren bin, liegt am Meer.', options: ['die', 'der', 'dem'], answer: 1, explain: 'Wo? — in + Dativ; женский род в Dativ — der: in der ich geboren bin.' },
         { q: 'Der Nachbar, ___ Hund immer bellt, ist umgezogen.', options: ['deren', 'dem', 'dessen'], answer: 2, explain: 'Принадлежность («собака которого»): для мужского рода — dessen.' },
-        { q: 'Das ist alles, ___ ich darüber weiß.', options: ['was', 'das', 'wo'], answer: 0, explain: 'После alles, etwas, nichts относительное придаточное вводится словом was.' }
+        { q: 'Das ist alles, ___ ich darüber weiß.', options: ['was', 'das', 'wo'], answer: 0, explain: 'После alles, etwas, nichts относительное придаточное вводится словом was.' },
+        { q: 'Die Leute, ___ über uns wohnen, sind sehr laut.', options: ['die', 'denen', 'der'], answer: 0, explain: 'Местоимение — подлежащее придаточного, множественное число, Nominativ: «die».' },
+        { q: 'Die Kollegin, ___ ich beim Umzug geholfen habe, hat mich zum Essen eingeladen.', options: ['die', 'der', 'den'], answer: 1, explain: '«helfen» требует Dativ; женский род в Dativ — «der» (как артикль: «Ich habe der Kollegin geholfen»).' },
+        { q: 'Der Mann, ___ das Auto gehört, wohnt im Erdgeschoss.', options: ['der', 'den', 'dem'], answer: 2, explain: '«gehören» требует Dativ (кому принадлежит?); мужской род в Dativ — «dem». Подлежащее придаточного — «das Auto».' },
+        { q: 'Das ist die Stelle, für ___ ich mich interessiere.', options: ['der', 'die', 'das'], answer: 1, explain: '«sich interessieren für» + Akkusativ; женский род в Akkusativ — «die». Предлог стоит перед относительным местоимением.' },
+        { q: 'Das ist das Krankenhaus, ___ meine Tochter geboren wurde.', options: ['wo', 'was', 'das'], answer: 0, explain: 'Если придаточное называет место, вместо «in dem» можно использовать «wo»: «das Krankenhaus, wo (= in dem) …». Просто «das» без предлога здесь невозможно.' },
+        { q: 'Ich suche ein Hotel, ___ nicht zu teuer ist.', options: ['dem', 'den', 'das'], answer: 2, explain: 'Местоимение — подлежащее придаточного, средний род, Nominativ: «das Hotel, das …».' },
+        { q: 'Die Freunde, mit ___ wir in den Urlaub fahren, kommen aus Polen.', options: ['denen', 'den', 'die'], answer: 0, explain: '«mit» требует Dativ; во множественном числе относительное местоимение в Dativ — «denen», и после предлога тоже.' },
+        { q: 'Der Bus, auf ___ wir warten, hat schon wieder Verspätung.', options: ['dem', 'den', 'der'], answer: 1, explain: 'Падеж определяет глагол: «warten auf» + Akkusativ; мужской род в Akkusativ — «den».' }
       ]
     },
     {
@@ -124,7 +172,15 @@ window.TELC.training = {
         { q: 'Es war sehr warm, deshalb hat sie das Fenster ___.', options: ['aufgemacht', 'aufmachen', 'geaufmacht'], answer: 0, explain: 'У глаголов с отделяемой приставкой ge- стоит между приставкой и корнем: auf-ge-macht.' },
         { q: 'Er ___ heute schon um fünf Uhr aufgestanden.', options: ['hat', 'ist', 'wird'], answer: 1, explain: 'aufstehen — изменение состояния, Perfekt с sein: er ist aufgestanden.' },
         { q: 'Am Wochenende habe ich meine Großmutter ___.', options: ['gebesucht', 'besuchen', 'besucht'], answer: 2, explain: 'Приставка be- неотделяемая, поэтому Partizip II образуется без ge-: besucht.' },
-        { q: 'Früher ___ es in unserem Dorf noch keinen Supermarkt.', options: ['gab', 'gibt', 'gegeben'], answer: 0, explain: 'Präteritum от es gibt — es gab («было, имелось»). Früher указывает на прошлое.' }
+        { q: 'Früher ___ es in unserem Dorf noch keinen Supermarkt.', options: ['gab', 'gibt', 'gegeben'], answer: 0, explain: 'Präteritum от es gibt — es gab («было, имелось»). Früher указывает на прошлое.' },
+        { q: 'Mein Mann hat drei Jahre in Kiew Medizin ___.', options: ['gestudiert', 'studiert', 'studieren'], answer: 1, explain: 'Глаголы на «-ieren» образуют Partizip II без «ge-» и с окончанием -t: «studiert», «telefoniert», «repariert».' },
+        { q: 'Was ___ denn hier passiert? Überall liegt Glas!', options: ['hat', 'wurde', 'ist'], answer: 2, explain: '«passieren» (как и «geschehen») образует Perfekt с «sein»: «Was ist passiert?»' },
+        { q: 'Wo ___ du gestern Abend? Ich habe dich dreimal angerufen.', options: ['bist', 'warst', 'hattest'], answer: 1, explain: 'У глагола «sein» в прошедшем времени обычно используют Präteritum: «du warst». Форма «bist» — настоящее время.' },
+        { q: 'Ich ___ gestern leider bis 20 Uhr arbeiten.', options: ['müsste', 'gemusst', 'musste'], answer: 2, explain: 'Модальные глаголы в прошедшем времени употребляются в Präteritum: «musste» (без умлаута). «müsste» — это Konjunktiv II.' },
+        { q: 'Ich habe nicht ___, dass der Kurs heute ausfällt.', options: ['gewusst', 'gewisst', 'gewissen'], answer: 0, explain: '«wissen» — смешанный глагол: меняется корневая гласная, но окончание -t — «wusste», «hat gewusst» (как «bringen – gebracht», «denken – gedacht»).' },
+        { q: 'Zeitungsmeldung: Der Bürgermeister ___ gestern zu einem Besuch nach Wien.', options: ['flog', 'fliegte', 'geflogen'], answer: 0, explain: 'В газетных сообщениях используют Präteritum; «fliegen» — неправильный глагол: «flog». В 3-м лице ед. числа у таких форм нет окончания.' },
+        { q: 'Ich ___ mich sehr beeilt, aber der Bus war schon weg.', options: ['bin', 'war', 'habe'], answer: 2, explain: 'Возвратные глаголы всегда образуют Perfekt с «haben», даже если обозначают движение: «Ich habe mich beeilt».' },
+        { q: 'Bist du schon einmal in Berlin ___?', options: ['gewesen', 'gesein', 'war'], answer: 0, explain: 'Partizip II от «sein» — «gewesen», Perfekt образуется с «sein»: «Ich bin in Berlin gewesen».' }
       ]
     },
     {
@@ -142,7 +198,15 @@ window.TELC.training = {
         { q: 'Ich ___ gern eine Tasse Kaffee und ein Stück Kuchen, bitte.', options: ['hätte', 'wäre', 'würde'], answer: 0, explain: 'Вежливый заказ: Ich hätte gern + Akkusativ. Würde требует инфинитива в конце.' },
         { q: '___ es möglich, den Termin auf Freitag zu verschieben?', options: ['Hätte', 'Wäre', 'Würde'], answer: 1, explain: 'möglich sein → Wäre es möglich …? — вежливый вопрос «возможно ли было бы …?».' },
         { q: 'Wenn ich doch nur besser Deutsch sprechen ___!', options: ['hätte', 'wäre', 'könnte'], answer: 2, explain: 'Нереальное желание с модальным глаголом: sprechen könnte — «если бы я только мог(ла)».' },
-        { q: '___ ich Sie kurz etwas fragen?', options: ['Dürfte', 'Wäre', 'Hätte'], answer: 0, explain: 'Dürfte ich …? — очень вежливая форма просьбы о разрешении.' }
+        { q: '___ ich Sie kurz etwas fragen?', options: ['Dürfte', 'Wäre', 'Hätte'], answer: 0, explain: 'Dürfte ich …? — очень вежливая форма просьбы о разрешении.' },
+        { q: 'Wenn ich seine Telefonnummer ___, würde ich ihn anrufen.', options: ['wusste', 'weiß', 'wüsste'], answer: 2, explain: 'Нереальное условие: у «wissen» собственная форма Konjunktiv II — «wüsste» (с умлаутом). «wusste» — это Präteritum.' },
+        { q: 'Wenn ich im Lotto gewinnen würde, ___ ich nicht mehr arbeiten.', options: ['musste', 'müsste', 'muss'], answer: 1, explain: 'В обеих частях нереального условия стоит Konjunktiv II; у модальных глаголов это формы с умлаутом: «müsste».' },
+        { q: 'Wir ___ am Samstag zusammen grillen. Was meinst du?', options: ['könnten', 'hätten', 'wären'], answer: 0, explain: 'Предложение, идея: «Wir könnten …» + Infinitiv — «мы могли бы …». «hätten» и «wären» с инфинитивом не сочетаются.' },
+        { q: 'Das Wetter ist schrecklich. Ich ___ jetzt gern am Meer.', options: ['hätte', 'wäre', 'würde'], answer: 1, explain: 'Желание «быть где-то»: «sein» → «wäre» — «Ich wäre jetzt gern am Meer». После «würde» нужен инфинитив.' },
+        { q: '___ du Lust, am Wochenende mit uns einen Ausflug zu machen?', options: ['Wärst', 'Würdest', 'Hättest'], answer: 2, explain: '«Lust haben» → Konjunktiv II «hättest»: «Hättest du Lust …?» — вежливое приглашение.' },
+        { q: 'Wenn das Wetter schöner wäre, ___ wir einen Ausflug machen.', options: ['würden', 'wären', 'hätten'], answer: 0, explain: 'В главной части нереального условия у обычных глаголов используется «würde» + Infinitiv: «würden wir … machen».' },
+        { q: 'Was ___ du an meiner Stelle tun?', options: ['würdest', 'würde', 'würden'], answer: 0, explain: '«würde» спрягается: ich würde, du würdest, er würde, wir würden. Для «du» — «würdest».' },
+        { q: 'Ich bin so müde. ___ ich doch nur schon Urlaub!', options: ['Wäre', 'Würde', 'Hätte'], answer: 2, explain: 'Нереальное желание без «wenn»: глагол стоит на первом месте. «Urlaub haben» → «Hätte ich doch nur Urlaub!»' }
       ]
     },
     {
@@ -160,14 +224,22 @@ window.TELC.training = {
         { q: 'Die Fenster müssen noch ___ werden.', options: ['geputzt', 'putzen', 'geputzen'], answer: 0, explain: 'В Passiv нужен Partizip II: putzen — правильный глагол, geputzt.' },
         { q: 'Wann ___ die Prüfungsergebnisse bekannt gegeben?', options: ['wird', 'werden', 'worden'], answer: 1, explain: 'Подлежащее die Prüfungsergebnisse — множественное число: werden bekannt gegeben.' },
         { q: 'Der Dieb ___ gestern von der Polizei gefasst worden.', options: ['hat', 'wird', 'ist'], answer: 2, explain: 'Passiv Perfekt образуется со вспомогательным глаголом sein: ist gefasst worden.' },
-        { q: 'Ich ___ letzte Woche zu einer Hochzeit eingeladen.', options: ['wurde', 'wurden', 'werde'], answer: 0, explain: 'letzte Woche — прошлое, подлежащее ich: wurde eingeladen.' }
+        { q: 'Ich ___ letzte Woche zu einer Hochzeit eingeladen.', options: ['wurde', 'wurden', 'werde'], answer: 0, explain: 'letzte Woche — прошлое, подлежащее ich: wurde eingeladen.' },
+        { q: 'Der Patient ___ sofort operiert werden.', options: ['wurde', 'ist', 'musste'], answer: 2, explain: 'В конце стоит «operiert werden» (Partizip II + «werden»), значит, на втором месте нужен модальный глагол: «musste operiert werden» — Passiv с модальным глаголом в Präteritum.' },
+        { q: 'Der Hausmeister ___ morgen die Heizung.', options: ['wird repariert', 'repariert', 'wurde repariert'], answer: 1, explain: 'Подлежащее «der Hausmeister» само выполняет действие, а «die Heizung» — дополнение, поэтому нужен Aktiv: «repariert». В Passiv было бы: «Die Heizung wird morgen repariert».' },
+        { q: 'Das Dach wurde ___ den Sturm stark beschädigt.', options: ['durch', 'von', 'mit'], answer: 0, explain: 'Причина или средство (не человек) в Passiv вводится предлогом «durch» + Akkusativ: «durch den Sturm». После «von» и «mit» был бы Dativ («dem Sturm»).' },
+        { q: 'Ich habe gehört, dass das Schwimmbad nächstes Jahr ___.', options: ['wird renoviert', 'renoviert werden', 'renoviert wird'], answer: 2, explain: 'В придаточном предложении спрягаемый глагол «wird» стоит в самом конце, после Partizip II: «renoviert wird».' },
+        { q: 'Du ___ am Flughafen von meinem Bruder abgeholt.', options: ['wirst', 'wird', 'bist'], answer: 0, explain: 'Passiv образуется с «werden», который согласуется с подлежащим: «du wirst abgeholt».' },
+        { q: 'Die Wohnung wird von ___ Maklerin vermietet.', options: ['eine', 'einer', 'einen'], answer: 1, explain: 'Действующее лицо вводится предлогом «von», который всегда требует Dativ: «von einer Maklerin».' },
+        { q: 'Mir ___ gestern am Bahnhof das Fahrrad gestohlen.', options: ['wurde', 'wurden', 'wurdest'], answer: 0, explain: 'Подлежащее здесь — «das Fahrrad» (ед. число), а «mir» — дополнение в Dativ, поэтому «wurde gestohlen».' },
+        { q: 'Wann und wo ___ Sie geboren?', options: ['haben', 'sind', 'waren'], answer: 1, explain: 'О живых людях говорят «Ich bin … geboren» (или «Ich wurde … geboren»). С «haben» эта форма не образуется.' }
       ]
     },
     {
       id: 'modalverben',
       title: 'Modalverben',
       titleRu: 'Модальные глаголы',
-      rule: 'Модальный глагол стоит на втором месте, смысловой глагол — в инфинитиве в конце: Ich muss heute lange arbeiten.\nkönnen — возможность, умение; müssen — необходимость; dürfen — разрешение, nicht dürfen — запрет; sollen — чужое поручение или совет (Der Arzt sagt, ich soll viel trinken); wollen — твёрдое намерение; möchten — вежливое желание; mögen — нравиться (Ich mag keinen Fisch).\nВ единственном числе меняется корневая гласная, а формы ich и er/sie/es совпадают и не имеют окончания: ich kann, du kannst, er kann; ich muss, ich darf, ich will, ich soll, ich mag.\nВ прошедшем времени используют Präteritum без умлаута: konnte, musste, durfte, wollte, sollte, mochte. Формы с умлаутом (könnte, müsste, dürfte) — это Konjunktiv II.',
+      rule: 'Модальный глагол стоит на втором месте, смысловой глагол — в инфинитиве в конце: Ich muss heute lange arbeiten.\nkönnen — возможность, умение; müssen — необходимость; dürfen — разрешение, nicht dürfen — запрет; sollen — чужое поручение или совет (Der Arzt sagt, ich soll viel trinken); wollen — твёрдое намерение; möchten — вежливое желание; mögen — нравиться (Ich mag keinen Fisch).\nВ единственном числе (кроме sollen) меняется корневая гласная, а формы ich и er/sie/es совпадают и не имеют окончания: ich kann, du kannst, er kann; ich muss, ich darf, ich will, ich soll, ich mag.\nВ прошедшем времени используют Präteritum без умлаута: konnte, musste, durfte, wollte, sollte, mochte. Формы с умлаутом (könnte, müsste, dürfte) — это Konjunktiv II.',
       questions: [
         { q: 'Hier ___ man nicht parken. Das ist verboten.', options: ['darf', 'muss', 'möchte'], answer: 0, explain: 'Запрет выражается через nicht dürfen. «Muss nicht» означало бы «не обязан».' },
         { q: 'Ich ___ morgen früh aufstehen, weil mein Zug um sechs Uhr fährt.', options: ['darf', 'mag', 'muss'], answer: 2, explain: 'Необходимость — müssen: ich muss.' },
@@ -178,7 +250,15 @@ window.TELC.training = {
         { q: 'Guten Tag, ich ___ gern einen Termin bei Frau Dr. Klein vereinbaren.', options: ['möchte', 'mag', 'darf'], answer: 0, explain: 'Вежливое желание: ich möchte gern + Infinitiv.' },
         { q: 'Kinder, ihr ___ die Hausaufgaben bis morgen machen.', options: ['musst', 'müsst', 'müssen'], answer: 1, explain: 'Форма для ihr: ihr müsst. Musst — это du, müssen — wir/sie/Sie.' },
         { q: 'Er ___ gestern nicht zum Kurs kommen, weil er krank war.', options: ['könnte', 'kann', 'konnte'], answer: 2, explain: 'gestern — прошедшее время: Präteritum konnte (без умлаута).' },
-        { q: 'Sie ___ unbedingt Ärztin werden, das ist ihr großer Traum.', options: ['will', 'soll', 'darf'], answer: 0, explain: 'Твёрдое желание, намерение — wollen: sie will.' }
+        { q: 'Sie ___ unbedingt Ärztin werden, das ist ihr großer Traum.', options: ['will', 'soll', 'darf'], answer: 0, explain: 'Твёрдое желание, намерение — wollen: sie will.' },
+        { q: 'Du ___ mir nicht helfen, ich schaffe das allein. Aber danke!', options: ['darfst', 'musst', 'willst'], answer: 1, explain: '«nicht müssen» — «не обязан, нет необходимости». «nicht dürfen» означало бы запрет («тебе нельзя»).' },
+        { q: 'Entschuldigung, ___ ich hier kurz mein Handy aufladen? – Ja, natürlich.', options: ['Darf', 'Muss', 'Will'], answer: 0, explain: 'Просьба о разрешении: «Darf ich …?» — «можно мне …?».' },
+        { q: 'Du siehst müde aus. ___ ich dir einen Tee machen?', options: ['Mag', 'Will', 'Soll'], answer: 2, explain: 'Предложение помощи: «Soll ich …?» — «мне сделать …?», говорящий спрашивает о желании собеседника.' },
+        { q: 'Am Montag ___.', options: ['ich muss zum Jobcenter gehen', 'muss ich zum Jobcenter gehen', 'muss ich gehen zum Jobcenter'], answer: 1, explain: 'Модальный глагол стоит на втором месте (после «Am Montag»), подлежащее — сразу за ним, а инфинитив — в самом конце предложения.' },
+        { q: 'Ich ___ jetzt leider nach Hause, es ist schon spät.', options: ['mag', 'darf', 'muss'], answer: 2, explain: 'Необходимость — «müssen». Если есть указание направления («nach Hause»), инфинитив «gehen» часто опускают: «Ich muss nach Hause».' },
+        { q: 'Ich habe meine Brille vergessen und ___ den Fahrplan nicht lesen.', options: ['kann', 'soll', 'mag'], answer: 0, explain: '«können» выражает возможность: без очков я не в состоянии прочитать — «ich kann nicht lesen».' },
+        { q: 'Warum ___ du nicht mitkommen? Hast du keine Lust?', options: ['will', 'wollt', 'willst'], answer: 2, explain: 'Форма для «du» получает окончание -st: «du willst». «will» — это ich/er, «wollt» — ihr.' },
+        { q: 'Gestern ___ ich ins Kino gehen, aber es gab keine Karten mehr.', options: ['wollte', 'möchte', 'mochte'], answer: 0, explain: 'У «möchte» нет своей формы прошедшего времени — вместо неё используют «wollte». «mochte» значит «любил, нравилось» и с инфинитивом не употребляется.' }
       ]
     },
     {
@@ -189,14 +269,22 @@ window.TELC.training = {
       questions: [
         { q: 'Kannst du ___ bitte das Salz geben?', options: ['mich', 'mir', 'mein'], answer: 1, explain: 'geben + Dativ (кому?): mir.' },
         { q: 'Ich habe ___ gestern im Supermarkt gesehen, aber er hat mich nicht bemerkt.', options: ['ihn', 'ihm', 'er'], answer: 0, explain: 'sehen + Akkusativ: er → ihn.' },
-        { q: 'Wir treffen ___ um acht Uhr vor dem Kino.', options: ['euch', 'sich', 'uns'], answer: 2, explain: 'sich treffen — возвратный глагол; для wir возвратное местоимение — uns.' },
+        { q: 'Wir treffen ___ um acht Uhr vor dem Kino.', options: ['mich', 'sich', 'uns'], answer: 2, explain: 'sich treffen — возвратный глагол; для wir возвратное местоимение — uns.' },
         { q: 'Vor dem Essen wasche ich ___ die Hände.', options: ['mir', 'mich', 'sich'], answer: 0, explain: 'Есть прямое дополнение (die Hände), поэтому возвратное местоимение стоит в Dativ: mir.' },
         { q: 'Das ist Frau Becker und das ist ___ Mann.', options: ['sein', 'ihr', 'ihre'], answer: 1, explain: 'Владелец — женщина (sie → ihr); der Mann мужского рода, Nominativ — без окончания: ihr Mann.' },
         { q: 'Hat ___ meinen Schlüssel gesehen? Ich finde ihn nicht.', options: ['niemanden', 'etwas', 'jemand'], answer: 2, explain: 'jemand — «кто-нибудь», подлежащее в Nominativ.' },
         { q: 'Ich brauche einen Stift. Hast du ___?', options: ['einen', 'eins', 'ein'], answer: 0, explain: 'Местоимение заменяет einen Stift (мужской род, Akkusativ): einen.' },
         { q: 'In Deutschland isst ___ viel Brot.', options: ['Mann', 'man', 'alle'], answer: 1, explain: 'man — неопределённо-личное местоимение («люди вообще»), глагол в 3-м лице ед. числа. Пишется с маленькой буквы и одной n.' },
         { q: 'Gefällt ___ die neue Wohnung, Herr Weber?', options: ['Sie', 'Ihr', 'Ihnen'], answer: 2, explain: 'gefallen + Dativ; вежливая форма в Dativ — Ihnen.' },
-        { q: 'Er hat ___ sehr über das Geschenk gefreut.', options: ['sich', 'ihn', 'ihm'], answer: 0, explain: 'sich freuen — возвратный глагол; в 3-м лице возвратное местоимение — sich.' }
+        { q: 'Er hat ___ sehr über das Geschenk gefreut.', options: ['sich', 'ihn', 'ihm'], answer: 0, explain: 'sich freuen — возвратный глагол; в 3-м лице возвратное местоимение — sich.' },
+        { q: 'Kinder, wo sind ___ Schuhe? Wir müssen los!', options: ['euer', 'eure', 'euch'], answer: 1, explain: 'Притяжательное местоимение для «ihr» — «euer»; перед множественным числом оно получает окончание -e и теряет «e» в корне: «eure Schuhe».' },
+        { q: 'Das ist mein Kuli. Gibst du ___ bitte zurück?', options: ['mir ihn', 'ihm mich', 'ihn mir'], answer: 2, explain: 'Если оба дополнения — местоимения, Akkusativ стоит перед Dativ: «ihn mir». «der Kuli» → «ihn».' },
+        { q: 'Meine Eltern wohnen weit weg. Ich schreibe ___ jede Woche eine Nachricht.', options: ['sie', 'ihnen', 'ihr'], answer: 1, explain: '«schreiben» + Dativ (кому?); «sie» (они) в Dativ — «ihnen».' },
+        { q: 'Beeil ___, der Zug fährt in fünf Minuten!', options: ['dich', 'dir', 'sich'], answer: 0, explain: '«sich beeilen» — возвратный глагол; для «du» возвратное местоимение в Akkusativ — «dich».' },
+        { q: 'Ich habe dreimal geklingelt, aber ___ hat die Tür geöffnet.', options: ['jemand', 'nichts', 'niemand'], answer: 2, explain: '«niemand» — «никто». В немецком предложении достаточно одного отрицания, «nicht» добавлять не нужно.' },
+        { q: 'Wie geht ___ Ihrer Mutter nach der Operation?', options: ['es', 'sie', 'ihr'], answer: 0, explain: 'В выражении «Wie geht es …?» подлежащее — безличное «es», а человек стоит в Dativ: «Wie geht es Ihrer Mutter?»' },
+        { q: 'Haben wir noch Eier? – Ja, im Kühlschrank sind noch ___.', options: ['welche', 'eine', 'ein'], answer: 0, explain: 'Во множественном числе существительное без артикля заменяют местоимением «welche»: «Es sind noch welche da».' },
+        { q: 'Wo ist meine Tasche? Ich kann ___ nirgends finden.', options: ['ihn', 'sie', 'es'], answer: 1, explain: 'Местоимение повторяет род существительного: «die Tasche» → «sie» (Akkusativ), даже если это предмет.' }
       ]
     },
     {
@@ -214,7 +302,15 @@ window.TELC.training = {
         { q: 'Er spricht ___ Deutsch als sein Bruder.', options: ['besser', 'guter', 'am besten'], answer: 0, explain: 'Komparativ от gut — besser.' },
         { q: 'Was isst du am ___: Fisch, Fleisch oder Gemüse?', options: ['lieber', 'liebsten', 'gern'], answer: 1, explain: 'Superlativ от gern: am liebsten — «больше всего».' },
         { q: 'Wir brauchen eine ___ Wohnung, denn wir bekommen ein Kind.', options: ['größer', 'am größten', 'größere'], answer: 2, explain: 'Komparativ перед существительным склоняется: eine größere Wohnung (Akkusativ, женский род).' },
-        { q: 'Je mehr ich lerne, ___ besser verstehe ich die Grammatik.', options: ['desto', 'als', 'so'], answer: 0, explain: 'Конструкция je + Komparativ …, desto + Komparativ … — «чем …, тем …».' }
+        { q: 'Je mehr ich lerne, ___ besser verstehe ich die Grammatik.', options: ['desto', 'als', 'so'], answer: 0, explain: 'Конструкция je + Komparativ …, desto + Komparativ … — «чем …, тем …».' },
+        { q: 'In der neuen Firma verdiene ich ___ als früher.', options: ['vieler', 'mehr', 'am meisten'], answer: 1, explain: 'Komparativ от «viel» — «mehr» (особая форма): «viel – mehr – am meisten».' },
+        { q: 'Die Wohnung im Zentrum ist viel ___ als die am Stadtrand.', options: ['teurer', 'teuer', 'mehr teuer'], answer: 0, explain: 'Komparativ образуется окончанием -er, а не словом «mehr»; у «teuer» при этом выпадает «e»: «teurer».' },
+        { q: 'Der Zug ist schneller ___ der Bus.', options: ['wie', 'so', 'als'], answer: 2, explain: 'После Komparativ сравнение вводится словом «als». «wie» употребляется только при равенстве: «so schnell wie».' },
+        { q: 'Wir wohnen im ___ Haus der Straße.', options: ['älteste', 'älter', 'ältesten'], answer: 2, explain: 'Superlativ перед существительным склоняется как обычное прилагательное: Dativ после «im» (= in dem) — окончание -en: «im ältesten Haus».' },
+        { q: 'Kannst du bitte etwas ___ sprechen? Ich verstehe dich nicht.', options: ['läuter', 'lauter', 'am lautesten'], answer: 1, explain: 'Прилагательные с «au» умлаут не получают: «laut – lauter – am lautesten».' },
+        { q: 'Der Februar ist der ___ Monat des Jahres.', options: ['kürzeste', 'kürzste', 'kürzere'], answer: 0, explain: 'После -t, -d, -s, -ß, -z в Superlativ вставляется «e»: «kurz – kürzer – der kürzeste».' },
+        { q: 'Die Mieten in den Großstädten werden immer ___.', options: ['hoch', 'am höchsten', 'höher'], answer: 2, explain: '«immer» + Komparativ — «всё более …»: «immer höher» — «всё выше». Komparativ от «hoch» — «höher» (без «c»).' },
+        { q: 'Mit dem Auto geht es ___ schneller als mit dem Bus.', options: ['viel', 'sehr', 'mehr'], answer: 0, explain: 'Komparativ усиливается словом «viel» («гораздо»): «viel schneller». «sehr» употребляется только с обычной формой: «sehr schnell».' }
       ]
     },
     {
@@ -232,7 +328,15 @@ window.TELC.training = {
         { q: 'Lass uns morgen zusammen ins Kino ___!', options: ['gehen', 'zu gehen', 'gegangen'], answer: 0, explain: 'После lassen инфинитив употребляется без zu.' },
         { q: 'Er hat versprochen, morgen pünktlich ___.', options: ['sein', 'zu sein', 'ist'], answer: 1, explain: 'После versprechen — инфинитив с zu: pünktlich zu sein.' },
         { q: 'Können Sie mir bitte sagen, wo ___?', options: ['ist der Bahnhof', 'der Bahnhof sein', 'der Bahnhof ist'], answer: 2, explain: 'Косвенный вопрос — это придаточное: глагол ist стоит в конце.' },
-        { q: 'Er verließ die Party, ohne sich ___.', options: ['zu verabschieden', 'verabschieden', 'verabschiedet'], answer: 0, explain: 'Конструкция ohne … zu + Infinitiv — «не сделав чего-то».' }
+        { q: 'Er verließ die Party, ohne sich ___.', options: ['zu verabschieden', 'verabschieden', 'verabschiedet'], answer: 0, explain: 'Конструкция ohne … zu + Infinitiv — «не сделав чего-то».' },
+        { q: 'Ich höre die Nachbarn jeden Abend laut ___.', options: ['zu streiten', 'streiten', 'gestritten'], answer: 1, explain: 'После глаголов восприятия «hören» и «sehen» инфинитив употребляется без «zu»: «Ich höre sie streiten».' },
+        { q: 'Weißt du, wann der Zug in Berlin ___?', options: ['kommt an', 'anzukommen', 'ankommt'], answer: 2, explain: 'В придаточном глагол с отделяемой приставкой стоит в конце и пишется слитно: «ankommt».' },
+        { q: 'Ich habe vor, ___.', options: ['nächstes Jahr den Führerschein zu machen', 'zu machen nächstes Jahr den Führerschein', 'nächstes Jahr zu den Führerschein machen'], answer: 0, explain: 'В инфинитивном обороте «zu» + Infinitiv стоит в самом конце, все дополнения и обстоятельства — перед ним.' },
+        { q: 'Es ist schön, am Wochenende länger schlafen ___.', options: ['können', 'zu können', 'gekonnt'], answer: 1, explain: 'После «es ist schön» нужен инфинитив с «zu». Если в обороте есть модальный глагол, «zu» стоит перед ним: «schlafen zu können».' },
+        { q: 'Ich brauche das Auto, ___ zur Arbeit zu fahren.', options: ['statt', 'ohne', 'um'], answer: 2, explain: 'Цель («чтобы») выражается конструкцией «um … zu» + Infinitiv. «ohne … zu» значит «не делая», «statt … zu» — «вместо того чтобы».' },
+        { q: 'Vergiss bitte nicht, die Rechnung ___!', options: ['zu bezahlen', 'bezuzahlen', 'bezahlen'], answer: 0, explain: 'Приставка «be-» неотделяемая, поэтому «zu» стоит отдельно перед глаголом: «zu bezahlen». Внутрь слова «zu» ставится только у отделяемых глаголов («einzukaufen»).' },
+        { q: 'Ob der Kurs morgen stattfindet, ___ noch nicht.', options: ['ich weiß', 'weiß', 'weiß ich'], answer: 2, explain: 'Придаточное занимает первое место, поэтому главное предложение начинается с глагола, а подлежащее стоит после него: «…, weiß ich noch nicht».' },
+        { q: 'Bleiben Sie bitte ___, ich hole sofort den Arzt.', options: ['sitzen', 'zu sitzen', 'gesessen'], answer: 0, explain: 'После «bleiben» инфинитив употребляется без «zu»: «sitzen bleiben», «stehen bleiben».' }
       ]
     },
     {
@@ -250,7 +354,15 @@ window.TELC.training = {
         { q: 'Morgen beginnt mein Urlaub. Ich freue mich schon sehr ___.', options: ['darauf', 'dafür', 'daran'], answer: 0, explain: 'sich freuen auf → darauf (о предстоящем событии).' },
         { q: '___ denkst du gerade? – An meine Freundin.', options: ['Woran', 'Wen', 'An wen'], answer: 2, explain: 'denken an; в ответе назван человек, поэтому вопрос — предлог + wen: An wen?' },
         { q: 'Interessierst du dich für Politik? – Nein, ___ interessiere ich mich überhaupt nicht.', options: ['darauf', 'dafür', 'damit'], answer: 1, explain: 'sich interessieren für → dafür.' },
-        { q: '___ ärgerst du dich so? – Über den Lärm im Haus.', options: ['Worüber', 'Wovon', 'Über wen'], answer: 0, explain: 'sich ärgern über; вопрос о предмете — worüber.' }
+        { q: '___ ärgerst du dich so? – Über den Lärm im Haus.', options: ['Worüber', 'Wovon', 'Über wen'], answer: 0, explain: 'sich ärgern über; вопрос о предмете — worüber.' },
+        { q: '___ du rufst den Vermieter an, oder ich mache es selbst.', options: ['Weder', 'Entweder', 'Sowohl'], answer: 1, explain: 'Во второй части стоит «oder», значит, это «entweder … oder» — «или … или». «entweder» может соединять и целые предложения.' },
+        { q: 'Die Praxis ist sowohl vormittags ___ nachmittags geöffnet.', options: ['als auch', 'oder auch', 'sondern auch'], answer: 0, explain: '«sowohl … als auch» — «как …, так и». «sondern auch» употребляется только после «nicht nur».' },
+        { q: 'Ich esse ___ Fleisch noch Fisch, ich bin Vegetarier.', options: ['entweder', 'sowohl', 'weder'], answer: 2, explain: '«weder … noch» — «ни … ни». Отрицание уже содержится в союзе, «nicht» или «kein» не нужны.' },
+        { q: '___ früher du den Flug buchst, desto billiger ist er.', options: ['Je', 'Desto', 'Wie'], answer: 0, explain: '«je» + Komparativ вводит придаточное (глагол «buchst» в конце), «desto» + Komparativ — главное предложение: «чем раньше …, тем дешевле».' },
+        { q: 'Bist du mit dem neuen Vertrag zufrieden? – Ja, ich bin sehr zufrieden ___.', options: ['dafür', 'davon', 'damit'], answer: 2, explain: '«zufrieden mit» → о предмете: «da» + «mit» = «damit».' },
+        { q: 'Kennst du Frau Lehmann? Ich habe gestern lange ___ gesprochen.', options: ['damit', 'mit ihr', 'mit sie'], answer: 1, explain: 'О человеке местоименное наречие не употребляется: нужен предлог + личное местоимение. «mit» требует Dativ: «mit ihr».' },
+        { q: 'Bitte denken Sie ___, Ihren Ausweis mitzubringen.', options: ['darauf', 'dafür', 'daran'], answer: 2, explain: '«denken an» → «daran»; здесь оно указывает на следующий инфинитивный оборот. Перед гласной вставляется «r»: «da-r-an».' },
+        { q: 'Die Heizung ist kaputt. – Keine Sorge, ich kümmere mich ___.', options: ['darum', 'dafür', 'darüber'], answer: 0, explain: '«sich kümmern um» → о ситуации или предмете: «da» + «r» + «um» = «darum».' }
       ]
     }
   ],

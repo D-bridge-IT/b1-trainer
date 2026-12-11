@@ -9,13 +9,13 @@ window.TELC = window.TELC || {};
       headlines: [
         'Stadtbibliothek verlängert ihre Öffnungszeiten',
         'Neuer Wochenmarkt lockt viele Besucher an',
-        'Immer mehr Menschen reparieren, statt wegzuwerfen',
-        'Hallenbad bleibt wegen Renovierung monatelang geschlossen',
+        'Leihen statt kaufen: Werkzeug für das ganze Viertel',
+        'Deutsch üben ohne Lehrbuch: neuer Treffpunkt in der Volkshochschule',
         'Bibliothek sucht freiwillige Vorleser',
         'Kochen als Unterrichtsfach: Projekt an einer Grundschule',
-        'Eintritt ins Hallenbad wird teurer',
+        'Volkshochschule senkt die Preise für Deutschkurse',
         'Wochenmarkt muss vorübergehend umziehen',
-        'Reparaturen von Elektrogeräten werden immer teurer',
+        'Neues Geschäft verkauft gebrauchtes Werkzeug',
         'Grundschule bekommt eine neue Küche'
       ],
       texts: [
@@ -24,11 +24,11 @@ window.TELC = window.TELC || {};
           answer: 'e'
         },
         {
-          text: `Der Toaster funktioniert nicht mehr, die Lampe flackert, am Fahrrad klemmt die Bremse? Früher landeten solche Dinge schnell im Müll. Heute bringen viele Leute sie in ein sogenanntes Reparatur-Café. Dort helfen Freiwillige, kaputte Geräte wieder in Ordnung zu bringen – kostenlos, nur Ersatzteile muss man selbst bezahlen. In Deutschland gibt es inzwischen mehr als tausend solcher Treffpunkte, und jedes Jahr kommen neue dazu. „Die Leute wollen Geld sparen und etwas für die Umwelt tun“, sagt Organisator Uwe Kramer. Außerdem lernt man nebenbei nette Nachbarn kennen.`,
+          text: `Eine Bohrmaschine braucht man meistens nur ein paar Minuten im Jahr – trotzdem liegt in fast jedem Keller eine. Im Stadtteil Westend gibt es jetzt eine bessere Lösung: In einem früheren Blumenladen hat der Verein „Leihbar“ einen Raum eingerichtet, in dem man Werkzeug, Leitern oder auch eine Nähmaschine ausleihen kann. Mitglieder zahlen zwei Euro im Monat und dürfen die Sachen bis zu einer Woche behalten. Fast alle Geräte haben Nachbarn gespendet. „So spart man Geld und Platz in der Wohnung“, sagt Gründerin Meike Thiel. Geöffnet ist dienstags und samstags.`,
           answer: 'c'
         },
         {
-          text: `Wer in Bergheim schwimmen gehen möchte, muss bald in die Nachbarstadt fahren. Das Hallenbad am Stadtpark schließt am 1. September seine Türen, denn das Dach und die Duschen müssen erneuert werden. Die Arbeiten dauern voraussichtlich bis zum Frühjahr. Schulen und Vereine können in dieser Zeit das Bad in Altdorf nutzen; die Stadt bezahlt dafür die Fahrkarten. Eine gute Nachricht gibt es auch: Nach der Wiedereröffnung sollen die Eintrittspreise gleich bleiben. Bereits gekaufte Zehnerkarten verlieren ihre Gültigkeit nicht und können später weiter benutzt werden.`,
+          text: `Deutsch lernt man nicht nur im Kurs, sondern vor allem im Gespräch. Deshalb lädt die Volkshochschule Bergfeld seit Oktober jeden Donnerstag von 17 bis 19 Uhr zum „Sprachcafé“ ein. An kleinen Tischen unterhalten sich Zugewanderte und Einheimische bei Tee und Keksen über Alltagsthemen wie Arbeit, Familie oder Hobbys. Ein Lehrbuch gibt es nicht, und niemand korrigiert jeden Fehler. Anmelden muss man sich nicht, und die Teilnahme kostet nichts. Das Angebot kommt gut an: Zu den ersten Treffen kamen jeweils mehr als dreißig Gäste. Deshalb soll es das Sprachcafé bald auch am Samstagvormittag geben.`,
           answer: 'd'
         },
         {
@@ -82,7 +82,7 @@ Die Zahlen zeigen, dass sich das Projekt lohnt. Im ersten Jahr wurden die Räder
             'hat zu Hause keinen sicheren Platz für ein eigenes Fahrrad.'
           ],
           answer: 2,
-          explain: '«In ihrem Haus gibt es keinen Keller, und im Hof wurden schon mehrere Räder gestohlen» — негде безопасно хранить. Она сама говорит: «nicht schneller».'
+          explain: '«In ihrem Haus gibt es keinen Keller, und im Hof wurden schon mehrere Räder gestohlen» — негде безопасно хранить. Она сама говорит: «nicht schneller» (не a), а о продаже велосипеда в тексте нет ни слова: она лишь не хочет его покупать («möchte sie trotzdem nicht kaufen»).'
         },
         {
           q: 'Was hat die Stadt gegen die Probleme getan?',
@@ -151,7 +151,7 @@ Die Zahlen zeigen, dass sich das Projekt lohnt. Im ersten Jahr wurden die Räder
         },
         {
           title: '3-Zimmer-Wohnung mit Garten',
-          text: 'Ruhige Erdgeschosswohnung, 82 Quadratmeter, unmöbliert, mit eigenem kleinen Garten und Keller. Kaltmiete 950 Euro, frei ab 1. Juni. Schule und Supermarkt in der Nähe, Haustiere sind erlaubt. Besichtigung nach Vereinbarung: Hausverwaltung Brandt, Tel. 0351 / 555 05 06.'
+          text: 'Ruhige Erdgeschosswohnung, 82 Quadratmeter, unmöbliert, mit eigenem kleinem Garten und Keller. Kaltmiete 950 Euro, frei ab 1. Juni. Schule und Supermarkt in der Nähe, Haustiere sind erlaubt. Besichtigung nach Vereinbarung: Hausverwaltung Brandt, Tel. 0351 / 555 05 06.'
         },
         {
           title: 'Keine Angst vor dem Computer',
@@ -220,7 +220,7 @@ Die Zahlen zeigen, dass sich das Projekt lohnt. Im ersten Jahr wurden die Räder
 
 ich wohne jetzt schon drei Monate in Ihrer Wohnung in der Lindenstraße und bin eigentlich sehr zufrieden. Leider gibt es {21} letzter Woche ein Problem: Die Heizung im Wohnzimmer funktioniert nicht mehr richtig. {22} ich sie ganz aufdrehe, wird es im Zimmer nicht warm.
 
-Ich habe schon zweimal versucht, den Hausmeister anzurufen, {23} er war nie erreichbar. Deshalb schreibe ich jetzt {24} direkt. Könnten Sie bitte einen Handwerker schicken, {25} die Heizung repariert? Es {26} schön, wenn das noch in dieser Woche möglich wäre, denn nachts ist es schon ziemlich kalt.
+Ich habe schon zweimal versucht, den Hausmeister anzurufen, {23} er war nie erreichbar. Deshalb schreibe ich {24} jetzt direkt. Könnten Sie bitte einen Handwerker schicken, {25} die Heizung repariert? Es {26} schön, wenn das noch in dieser Woche möglich wäre, denn nachts ist es schon ziemlich kalt.
 
 Ich arbeite von zu Hause aus und bin deshalb fast immer da. Nur am Donnerstagvormittag habe ich einen {27} Termin beim Arzt. Bitte sagen Sie mir kurz Bescheid, {28} der Handwerker kommt, {29} ich auf jeden Fall zu Hause bin. Sie erreichen mich am besten {30} meiner Handynummer 0170 / 555 01 23.
 
@@ -240,14 +240,14 @@ Tomasz Nowak`,
           explain: 'Противоречие: включаю на полную, но «wird es … nicht warm» → уступительный союз «Obwohl» (хотя).'
         },
         {
-          options: ['denn', 'sondern', 'aber'],
+          options: ['weil', 'sondern', 'aber'],
           answer: 2,
-          explain: 'Противопоставление: пытался позвонить, «aber er war nie erreichbar». «sondern» возможно только после отрицания, «denn» вводит причину.'
+          explain: 'Противопоставление: пытался позвонить, «aber er war nie erreichbar». «sondern» возможно только после отрицания, а после «weil» глагол стоял бы в конце («weil er nie erreichbar war»), да и по смыслу это не причина.'
         },
         {
           options: ['Ihnen', 'Sie', 'Ihr'],
           answer: 0,
-          explain: '«schreiben» + Dativ (кому?): «schreibe ich jetzt Ihnen direkt».'
+          explain: '«schreiben» + Dativ (кому?): «schreibe ich Ihnen jetzt direkt». «Sie» — Akkusativ/Nominativ, «Ihr» — притяжательное местоимение.'
         },
         {
           options: ['den', 'der', 'dem'],
@@ -397,9 +397,9 @@ Elena Petrova`,
           explain: 'Она говорит: «ich habe auch gut verdient». Причина — «immer weniger Kontakt zu den Kunden».'
         },
         {
-          statement: 'Das Backen hat sie von ihrer Großmutter gelernt.',
+          statement: 'Das Backen hat ihr die Großmutter beigebracht.',
           answer: true,
-          explain: '«Das habe ich als Kind von meiner Großmutter gelernt».'
+          explain: '«Das habe ich als Kind von meiner Großmutter gelernt» — то есть печь её научила («beigebracht») бабушка.'
         },
         {
           statement: 'Ihre Eltern fanden die Idee mit dem Café sofort gut.',
@@ -449,26 +449,26 @@ Elena Petrova`,
         {
           v: 'f',
           context: 'Durchsage am Bahnhof',
-          script: `Achtung an Gleis 7. Der Intercity nach Köln über Hannover und Dortmund, planmäßige Abfahrt 14 Uhr 12, hat heute etwa 25 Minuten Verspätung. Grund dafür ist eine technische Störung. Der Zug fährt wie gewohnt von Gleis 7 ab. Reisende nach Hannover können auch den Regionalexpress um 14 Uhr 20 von Gleis 3 nehmen. Wir bitten um Entschuldigung.`,
-          statement: 'Der Intercity nach Köln fährt heute von einem anderen Gleis ab.',
+          script: `Liebe Besucherinnen und Besucher, ein Hinweis zu unserem Programm: Die Pinguine bekommen ihr Futter heute nicht wie gewohnt um drei, sondern erst um halb vier, weil vorher noch die Tierärztin kommt. Danach beantwortet unser Tierpfleger gern Ihre Fragen. Bei den Elefanten bleibt alles wie geplant. Unser Zoo ist heute bis 18 Uhr geöffnet. Wir wünschen Ihnen noch einen schönen Nachmittag.`,
+          statement: 'Die Fütterung der Pinguine fällt heute aus.',
           answer: false,
-          explain: '«Der Zug fährt wie gewohnt von Gleis 7 ab» — поезд только опаздывает. С пути 3 идёт другой поезд, Regionalexpress.'
+          explain: 'Кормление не отменяется, а переносится на полчаса: «heute nicht wie gewohnt um drei, sondern erst um halb vier».'
         },
         {
           v: 'm',
           context: 'Nachricht auf dem Anrufbeantworter',
-          script: `Hallo Katrin, hier ist Stefan. Du, wegen heute Abend: Ich schaffe es leider nicht um sieben, mein Chef hat noch eine Besprechung angesetzt. Der Film fängt ja erst um Viertel nach acht an. Können wir uns also um acht direkt vor dem Kino treffen? Die Karten habe ich schon im Internet gekauft. Ruf mich bitte kurz zurück, ob das für dich passt.`,
-          statement: 'Stefan hat die Kinokarten schon besorgt.',
+          script: `Hallo Katrin, hier ist Stefan. Es geht um deinen Umzug am Samstag. Mein Bruder braucht seinen Transporter am Wochenende nicht, wir können ihn also den ganzen Tag benutzen. Du musst nur das Benzin bezahlen. Ich hole dich um neun Uhr ab. Was uns noch fehlt, sind ein paar Kartons. Kannst du vielleicht im Supermarkt danach fragen? Melde dich kurz. Bis dann!`,
+          statement: 'Stefan hat schon ein Auto für den Umzug gefunden.',
           answer: true,
-          explain: '«Die Karten habe ich schon im Internet gekauft».'
+          explain: '«Mein Bruder braucht seinen Transporter am Wochenende nicht, wir können ihn also den ganzen Tag benutzen» — машина уже есть, не хватает только коробок.'
         },
         {
           v: 'f',
           context: 'Telefonansage einer Arztpraxis',
-          script: `Guten Tag, Sie sind mit der Praxis von Doktor Engel verbunden. Unsere Praxis ist vom 4. bis zum 15. August wegen Urlaub geschlossen. In dringenden Fällen wenden Sie sich bitte an Frau Doktor Sommer in der Schillerstraße 12. Rezepte können Sie ab dem 18. August wieder bei uns bestellen. Vielen Dank für Ihren Anruf.`,
-          statement: 'Während des Urlaubs kann man in dringenden Fällen zu einer anderen Ärztin gehen.',
+          script: `Guten Tag, Frau Demir, hier ist Optik Sander. Ihre neue Brille ist heute gekommen. Sie können sie ab morgen bei uns abholen. Wir haben montags bis freitags von neun bis halb sieben geöffnet und samstags von zehn bis vierzehn Uhr. Bitte planen Sie ungefähr zehn Minuten ein, damit wir die Brille richtig anpassen können. Einen Termin brauchen Sie dafür nicht. Auf Wiederhören!`,
+          statement: 'Frau Demir kann ihre Brille auch am Wochenende abholen.',
           answer: true,
-          explain: '«In dringenden Fällen wenden Sie sich bitte an Frau Doktor Sommer in der Schillerstraße 12».'
+          explain: 'Магазин открыт и в субботу: «samstags von zehn bis vierzehn Uhr». Записываться заранее не нужно.'
         },
         {
           v: 'm',
@@ -481,10 +481,10 @@ Elena Petrova`,
         {
           v: 'f',
           context: 'Durchsage im Supermarkt',
-          script: `Liebe Kundinnen und Kunden, heute ist unser Frischetag! An der Käsetheke bekommen Sie alle Sorten aus Frankreich zwanzig Prozent günstiger. Und in der Obstabteilung kostet das Kilo Äpfel aus der Region nur 1 Euro 49. Bitte beachten Sie: Diese Angebote gelten nur heute bis Ladenschluss um 20 Uhr. Wir wünschen Ihnen einen angenehmen Einkauf.`,
-          statement: 'Die Sonderangebote gelten nur an diesem Tag.',
+          script: `Liebe Kundinnen und Kunden, heute ist unser Frischetag! An der Käsetheke bekommen Sie alle Sorten aus Frankreich zwanzig Prozent günstiger. Und in der Obstabteilung kostet das Kilo Äpfel aus der Region nur einen Euro neunundvierzig. Bitte beachten Sie: Diese Angebote gelten nur heute bis Ladenschluss um 20 Uhr. Wir wünschen Ihnen einen angenehmen Einkauf.`,
+          statement: 'Wer die Angebote nutzen möchte, muss noch heute einkaufen.',
           answer: true,
-          explain: '«Diese Angebote gelten nur heute bis Ladenschluss um 20 Uhr».'
+          explain: '«Diese Angebote gelten nur heute bis Ladenschluss um 20 Uhr» — завтра этих цен уже не будет, покупать нужно сегодня.'
         }
       ]
     }
@@ -520,7 +520,7 @@ Am besten passt mir das zweite Wochenende im Juni, denn am ersten muss ich leide
 
 Am Samstag zeige ich dir die Altstadt, und danach können wir eine Schifffahrt auf der Elbe machen. Abends gehen wir in mein Lieblingsrestaurant. Wenn das Wetter schön ist, machen wir am Sonntag noch eine Radtour.
 
-Vom Hauptbahnhof nimmst du die Straßenbahn Linie 7 bis zur Haltestelle „Königsplatz“. Dort hole ich dich ab. Schreib mir bitte, wann dein Zug ankommt.
+Vom Hauptbahnhof nimmst du die Straßenbahnlinie 7 bis zur Haltestelle „Albertplatz“. Dort hole ich dich ab. Schreib mir bitte, wann dein Zug ankommt.
 
 Ich freue mich auf dich!
 

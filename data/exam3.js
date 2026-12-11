@@ -8,12 +8,12 @@ window.TELC = window.TELC || {};
     teil1: {
       headlines: [
         'Immer mehr Fahrraddiebstähle am Bahnhof',
-        'Reparieren statt wegwerfen: Freiwillige helfen bei kaputten Geräten',
+        'Tauschen statt kaufen: Samen und Pflanzen für Balkongärtner',
         'Bibliothek muss aus Kostengründen früher schließen',
         'Junge Leute stehen wieder häufiger am Herd',
         'Handwerksbetrieb sucht dringend Auszubildende',
         'Stadtbibliothek probiert Öffnung am Sonntag aus',
-        'Neues Elektrogeschäft eröffnet in der Innenstadt',
+        'Verein sucht Helfer für einen neuen Gemeinschaftsgarten',
         'Mehr Platz für Fahrräder am Hauptbahnhof',
         'Vier Tage arbeiten, drei Tage frei: Betrieb zieht positive Bilanz',
         'Restaurants verlieren immer mehr Gäste'
@@ -32,7 +32,7 @@ window.TELC = window.TELC || {};
           answer: 'd'
         },
         {
-          text: `Der Toaster wird nicht mehr warm, die Lampe flackert, am Lieblingspullover ist ein Loch? Dann lohnt sich ein Besuch im Gemeindehaus in der Gartenstraße. Dort treffen sich an jedem ersten Samstag im Monat Ehrenamtliche, die sich mit Technik, Holz oder Nähmaschinen auskennen. Gemeinsam mit den Besitzern versuchen sie, kaputte Dinge wieder in Ordnung zu bringen. Bezahlen muss man nur die Ersatzteile, eine kleine Spende ist aber willkommen. „Im letzten Jahr konnten wir zwei von drei Geräten retten“, berichtet Organisator Jens Albers stolz.`,
+          text: `Tomaten, Kräuter oder Sonnenblumen auf dem eigenen Balkon? Dafür muss man nicht viel Geld ausgeben. Am kommenden Samstag lädt der Verein „Grünes Viertel“ von 10 bis 14 Uhr zu einer Tauschbörse ins Bürgerhaus am Marktplatz ein. Wer Samen oder junge Pflanzen übrig hat, bringt sie mit und nimmt dafür andere mit nach Hause. Auch wer nichts zum Tauschen hat, ist willkommen und darf sich etwas aussuchen. Erfahrene Hobbygärtner erklären außerdem, was auf wenig Platz gut wächst. „Im letzten Frühjahr hatten wir über 200 Besucher“, berichtet Organisatorin Heike Albers.`,
           answer: 'b'
         },
         {
@@ -44,7 +44,7 @@ window.TELC = window.TELC || {};
 
     teil2: {
       title: 'Eine Stunde pro Woche, die viel verändert',
-      text: `Jeden Dienstag um kurz vor drei schließt Ingrid Hansen ihr Fahrrad vor der Stadtteilbibliothek in Bremen-Gröpelingen ab. Die 68-Jährige war fast vierzig Jahre lang Grundschullehrerin. Als sie vor drei Jahren in Rente ging, freute sie sich zuerst auf die viele freie Zeit. „Aber nach ein paar Monaten fehlte mir etwas“, erzählt sie. „Der Garten und die Reisen waren schön, aber ich wollte wieder gebraucht werden.“
+      text: `Jeden Dienstag um kurz vor drei schließt Ingrid Hansen ihr Fahrrad vor der Stadtteilbibliothek in Bremen-Gröpelingen ab. Die 68-Jährige war fast vierzig Jahre lang Grundschullehrerin. Als sie vor drei Jahren in den Ruhestand ging, freute sie sich zuerst auf die viele freie Zeit. „Aber nach ein paar Monaten fehlte mir etwas“, erzählt sie. „Der Garten und die Reisen waren schön, aber ich wollte wieder gebraucht werden.“
 
 In der Zeitung las sie von dem Projekt „Lesefreunde“. Die Bibliothek suchte Erwachsene, die einmal pro Woche mit einem Kind lesen üben. Eine pädagogische Ausbildung war nicht nötig, nur Geduld und Zuverlässigkeit. Frau Hansen meldete sich sofort. Bevor es losging, musste sie – wie alle anderen Freiwilligen – an zwei Nachmittagen einen Einführungskurs besuchen.
 
@@ -55,7 +55,7 @@ Emres Lehrerin hat schon bemerkt, dass er sich im Unterricht öfter meldet. Sein
 Inzwischen machen 25 Ehrenamtliche bei den „Lesefreunden“ mit, vom Studenten bis zur Rentnerin. Trotzdem stehen noch über dreißig Kinder auf der Warteliste. Projektleiter Thomas Reuter sucht deshalb dringend weitere Helfer. Besonders freut er sich über Männer, denn bisher sind fast alle Lesefreunde Frauen. Wer Interesse hat, kann sich jederzeit in der Bibliothek melden; der nächste Einführungskurs beginnt im September.`,
       items: [
         {
-          q: 'Nach ihrer Pensionierung …',
+          q: 'Im Ruhestand …',
           options: [
             'hatte Frau Hansen zu wenig Geld für Reisen.',
             'vermisste Frau Hansen eine sinnvolle Aufgabe.',
@@ -195,9 +195,9 @@ Inzwischen machen 25 Ehrenamtliche bei den „Lesefreunden“ mit, vom Studenten
           explain: 'Единственный курс йоги (c) идёт «immer dienstags von 19.00 bis 20.30 Uhr», а не в выходные. Подходящего объявления нет.'
         },
         {
-          text: 'Ihre Freundin möchte möglichst schnell das Niveau B1 erreichen. Sie hat eine dreijährige Tochter und braucht während des Unterrichts jemanden, der auf das Kind aufpasst.',
+          text: 'Ihre Freundin möchte möglichst schnell das Niveau B1 erreichen. Sie kann aber nur einen Kurs besuchen, zu dem sie ihre dreijährige Tochter mitbringen kann.',
           answer: 'b',
-          explain: 'Интенсивный курс «in nur acht Wochen», и «während des Unterrichts betreuen wir Ihre Kinder ab zwei Jahren kostenlos im Haus».'
+          explain: 'Интенсивный курс «in nur acht Wochen», и «während des Unterrichts betreuen wir Ihre Kinder ab zwei Jahren kostenlos im Haus» — дочь можно взять с собой. Курс a длится 12 недель и без присмотра за детьми; няня (k) сидит с ребёнком дома и не по утрам.'
         },
         {
           text: 'Sie ziehen am nächsten Samstag in eine neue Wohnung und brauchen Leute, die Ihnen beim Tragen der Möbel helfen.',
@@ -278,9 +278,9 @@ Ana Souza`,
           v: 'f',
           name: 'Frau Berger',
           script: `Ich bin ehrlich: Ins Fitnessstudio gehe ich nicht mehr. Ich war zwei Jahre lang Mitglied und habe jeden Monat 40 Euro bezahlt, aber ich war vielleicht zehnmal dort. Jetzt fahre ich jeden Tag mit dem Fahrrad zur Arbeit, das sind acht Kilometer hin und acht Kilometer zurück. Auch wenn es regnet. Seitdem fühle ich mich viel besser, und Geld spare ich auch noch. Mehr Sport brauche ich nicht.`,
-          statement: 'Frau Berger trainiert regelmäßig im Fitnessstudio.',
+          statement: 'Frau Berger findet, dass sich das Fitnessstudio für sie gelohnt hat.',
           answer: false,
-          explain: 'Она говорит: «Ins Fitnessstudio gehe ich nicht mehr» — теперь она ездит на работу на велосипеде.'
+          explain: 'Она платила «jeden Monat 40 Euro», но была там «vielleicht zehnmal» — абонемент себя не оправдал. Поэтому: «Ins Fitnessstudio gehe ich nicht mehr», теперь она ездит на велосипеде и «Geld spare ich auch noch».'
         },
         {
           v: 'm',
@@ -349,8 +349,8 @@ Ana Souza`,
         { statement: 'Herr Moreno hat in Spanien seine Arbeit verloren.', answer: true, explain: '«Meine Firma musste schließen, und ich habe fast ein Jahr lang keine neue Stelle gefunden» — он остался без работы.' },
         { statement: 'Den Deutschkurs musste er selbst bezahlen.', answer: false, explain: '«Die Verkehrsbetriebe haben mir zuerst einen Sprachkurs bezahlt» — курс оплатил работодатель.' },
         { statement: 'Die Prüfung für den Busführerschein hat er sofort bestanden.', answer: false, explain: '«Beim ersten Mal bin ich in der Theorie durchgefallen» — сдал только со второй попытки.' },
-        { statement: 'Er arbeitet am liebsten in der Spätschicht.', answer: true, explain: '«Am liebsten habe ich aber die Spätschicht» — вечером улицы свободнее.' },
-        { statement: 'Viele ältere Fahrgäste kennt er persönlich.', answer: true, explain: '«Viele Fahrgäste kenne ich inzwischen persönlich, vor allem die älteren Leute».' },
+        { statement: 'Abends fährt er lieber Bus als früh am Morgen.', answer: true, explain: '«Am liebsten habe ich aber die Spätschicht. Abends sind die Straßen leerer und die Fahrgäste entspannter» — вечернюю смену он любит больше ранней (Frühschicht).' },
+        { statement: 'Manche Fahrgäste machen ihm kleine Geschenke.', answer: true, explain: 'Многих пассажиров он знает лично, и «manche bringen mir sogar Schokolade mit» — ему приносят шоколад, то есть делают маленькие подарки.' },
         { statement: 'Über unfreundliche Fahrgäste ärgert er sich heute noch sehr.', answer: false, explain: '«Am Anfang hat mich das sehr geärgert, aber heute bleibe ich ganz ruhig».' },
         { statement: 'Das Hamburger Wetter ist für ihn ein großes Problem.', answer: false, explain: '«Ehrlich gesagt stört mich das Wetter weniger, als ich gedacht habe» — ему не хватает только маминой еды.' },
         { statement: 'Seine Frau und seine Tochter sind später als er nach Hamburg gekommen.', answer: true, explain: '«Meine Frau und meine Tochter sind ein Jahr nach mir gekommen».' },
@@ -375,15 +375,15 @@ Ana Souza`,
           script: `Guten Tag, Frau Petrova, hier ist Meier von der Firma Elektro Meier. Es geht um Ihre Waschmaschine. Das Ersatzteil ist leider noch nicht geliefert worden, deshalb kann unser Techniker morgen nicht zu Ihnen kommen. Ich kann Ihnen einen neuen Termin am Freitag zwischen acht und zehn Uhr anbieten. Bitte rufen Sie mich zurück und sagen Sie mir, ob das passt. Meine Nummer ist 55 43 21. Vielen Dank und auf Wiederhören.`,
           statement: 'Frau Petrova soll sich melden, ob ihr der neue Termin passt.',
           answer: true,
-          explain: '«Bitte rufen Sie mich zurück und sagen Sie mir, ob das passt» — её просят перезвонить по поводу нового термина в пятницу.'
+          explain: '«Bitte rufen Sie mich zurück und sagen Sie mir, ob das passt» — её просят перезвонить и сказать, подходит ли новое время в пятницу.'
         },
         {
           v: 'f',
           context: 'Verkehrsmeldung im Radio',
-          script: `Und nun die Verkehrslage. Auf der Autobahn 7 in Richtung Hannover hat es zwischen Soltau und Bad Fallingbostel einen Unfall gegeben. Die rechte Spur ist gesperrt, der Verkehr staut sich auf sechs Kilometern. Rechnen Sie mit etwa 30 Minuten Verspätung. Wenn Sie können, fahren Sie in Soltau ab und nutzen Sie die Bundesstraße. Wir informieren Sie wieder in einer halben Stunde.`,
-          statement: 'Die Autobahn ist nach einem Unfall komplett gesperrt.',
+          script: `Und hier noch ein Hinweis für das Wochenende. Am Sonntag findet wieder der große Stadtlauf statt. Deshalb ist die Innenstadt von neun bis vierzehn Uhr für Autos gesperrt, und auch die Busse fahren eine andere Strecke. Am besten nehmen Sie die U-Bahn. Sie fährt am Sonntag sogar öfter als sonst, nämlich alle fünf Minuten. Wer zuschauen möchte: Der Start ist um halb zehn am Rathaus.`,
+          statement: 'Wegen des Stadtlaufs fährt am Sonntag keine U-Bahn.',
           answer: false,
-          explain: 'Перекрыта только одна полоса: «Die rechte Spur ist gesperrt», движение идёт, но с пробкой.'
+          explain: 'Метро ходит даже чаще обычного: «Sie fährt am Sonntag sogar öfter als sonst». Закрыт только проезд для машин, а автобусы идут другим маршрутом.'
         },
         {
           v: 'm',
@@ -396,10 +396,10 @@ Ana Souza`,
         {
           v: 'f',
           context: 'Telefonansage einer Arztpraxis',
-          script: `Guten Tag, Sie sind mit der Praxis von Doktor Seidel verbunden. Unsere Praxis ist vom 5. bis zum 16. August wegen Urlaub geschlossen. In dringenden Fällen wenden Sie sich bitte an Frau Doktor Kurz in der Bahnhofstraße 12, Telefon 44 67 80. Rezepte können Sie ab dem 19. August wieder online bestellen. Vielen Dank für Ihren Anruf.`,
-          statement: 'In dringenden Fällen kann man während des Urlaubs zu einer anderen Ärztin gehen.',
+          script: `Guten Tag, Herr Costa, hier ist die Volkshochschule. Sie haben sich für unseren Kochkurs am Mittwochabend angemeldet. Leider ist die Kursleiterin krank, und der erste Abend kann nicht stattfinden. Wir beginnen deshalb nicht am siebten, sondern erst am vierzehnten Oktober. Die Uhrzeit, der Raum und der Preis bleiben gleich. Falls Ihnen das nicht passt, rufen Sie uns bitte an.`,
+          statement: 'Der Kochkurs fängt eine Woche später an.',
           answer: true,
-          explain: '«In dringenden Fällen wenden Sie sich bitte an Frau Doktor Kurz» — на время отпуска есть замещающий врач.'
+          explain: '«Wir beginnen deshalb nicht am siebten, sondern erst am vierzehnten Oktober» — начало сдвигается ровно на неделю. Время и место не меняются.'
         }
       ]
     }
