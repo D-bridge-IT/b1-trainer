@@ -30,7 +30,7 @@ window.TELC = window.TELC || {};
       ]
     },
     teil2: {
-      title: 'Mit 41 Jahren noch einmal in die Lehre',
+      title: 'Mit 41 Jahren in der Lehre',
       text: `Wenn Tamara Jelić morgens um halb sieben die Werkstatt der Firma Elektro Sandner in Bielefeld betritt, ist sie fast immer die Erste. Die 41-Jährige zieht ihre Arbeitsjacke an, prüft das Werkzeug und lädt Kabel in den Firmenwagen. Seit anderthalb Jahren macht sie hier eine Ausbildung zur Elektronikerin – zusammen mit drei jungen Männern, die ihre Söhne sein könnten.
 
 Fünfzehn Jahre lang hatte Tamara Jelić an der Kasse eines Baumarkts gesessen. „Die Arbeit war nicht schlecht, aber ich habe jeden Tag dasselbe gemacht“, erzählt sie. Als der Markt vor zwei Jahren geschlossen wurde, verlor sie ihre Stelle. Bei der Arbeitsagentur sagte man ihr, dass Handwerksbetriebe dringend Leute suchen. Ein zweiwöchiges Praktikum bei Elektro Sandner gefiel ihr so gut, dass sie sich danach sofort um einen Ausbildungsplatz bewarb.

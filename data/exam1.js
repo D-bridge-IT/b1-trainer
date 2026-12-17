@@ -250,7 +250,7 @@ deine Anna`
         'Was machen Sie gern in Ihrer Freizeit?',
         'Waren Sie schon einmal in einem anderen Land im Urlaub? Erzählen Sie bitte.'
       ],
-      model: `Ich heiße Elena Sokolova und komme aus der Ukraine, aus einer Stadt in der Nähe von Kiew. Seit drei Jahren lebe ich in Deutschland, und zwar in Düsseldorf. Dort wohne ich zusammen mit meinem Mann und unseren beiden Kindern in einer Dreizimmerwohnung. In meiner Heimat habe ich als Buchhalterin gearbeitet, im Moment besuche ich einen Deutschkurs an der Volkshochschule. Deutsch lerne ich seit ungefähr zwei Jahren. Außer Deutsch spreche ich Ukrainisch, Russisch und ein bisschen Englisch. In meiner Freizeit koche ich gern und gehe mit meiner Familie im Park spazieren. Und Sie? Woher kommen Sie?`
+      model: `Ich heiße Elena Sokolova und komme aus der Ukraine, aus einer Stadt in der Nähe von Kyjiw. Seit drei Jahren lebe ich in Deutschland, und zwar in Düsseldorf. Dort wohne ich zusammen mit meinem Mann und unseren beiden Kindern in einer Dreizimmerwohnung. In meiner Heimat habe ich als Buchhalterin gearbeitet, im Moment besuche ich einen Deutschkurs an der Volkshochschule. Deutsch lerne ich seit ungefähr zwei Jahren. Außer Deutsch spreche ich Ukrainisch, Russisch und ein bisschen Englisch. In meiner Freizeit koche ich gern und gehe mit meiner Familie im Park spazieren. Und Sie? Woher kommen Sie?`
     },
     teil2: {
       topic: 'Kinder und Smartphones',
@@ -270,7 +270,7 @@ Ich persönlich kann Frau Krüger gut verstehen, aber ich bin nicht ganz ihrer M
       situation: 'Maria, eine Teilnehmerin aus Ihrem Deutschkurs, zieht nächsten Monat in eine andere Stadt. Sie möchten zusammen mit Ihrer Gesprächspartnerin / Ihrem Gesprächspartner eine Abschiedsfeier für sie organisieren. Planen Sie gemeinsam, was Sie tun möchten.',
       points: ['Wann soll die Feier sein?', 'Wo feiern wir?', 'Essen und Getränke?', 'Ein Geschenk für Maria?', 'Wen laden wir ein?', 'Wer macht was?'],
       partnerLines: [
-        { v: 'f', t: 'Also, Maria zieht ja schon am Ende des Monats um. Ich finde, wir sollten die Feier am letzten Kurstag machen, direkt nach dem Unterricht. Was meinen Sie?' },
+        { v: 'f', t: 'Also, Maria zieht ja schon nächsten Monat um. Ich finde, wir sollten die Feier am letzten Kurstag machen, direkt nach dem Unterricht. Was meinen Sie?' },
         { v: 'f', t: 'Gut. Und wo sollen wir feiern? Wir könnten im Kursraum bleiben, oder wir gehen alle zusammen in ein Café. Was finden Sie besser?' },
         { v: 'f', t: 'Dann müssen wir über das Essen sprechen. Ich schlage vor, dass jeder eine Spezialität aus seinem Heimatland mitbringt. Oder haben Sie eine andere Idee?' },
         { v: 'f', t: 'Wir brauchen auch ein Geschenk. Vielleicht ein Fotobuch mit Bildern von unserem Kurs? Oder möchten Sie lieber etwas anderes schenken?' },

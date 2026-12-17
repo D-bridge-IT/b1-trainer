@@ -37,7 +37,7 @@ Eröffnet hat das Geschäft vor vier Jahren Katrin Oswald. Die 43-Jährige hat f
 
 Am Anfang kamen vor allem Studentinnen und Studenten. Heute kaufen bei ihr auch viele Familien und ältere Leute ein. „Gerade die Älteren kennen das noch von früher“, sagt Oswald. „Für sie ist es ganz normal, die Milchkanne mitzubringen.“ Ein Vorteil ist für viele Kunden, dass man genau die Menge nehmen kann, die man braucht – auch nur 100 Gramm Reis oder eine Handvoll Nüsse. So muss man zu Hause weniger Lebensmittel wegwerfen.
 
-Billig ist der Einkauf allerdings nicht immer. Fast alle Produkte kommen von Bio-Bauern aus der Umgebung und kosten deshalb oft etwas mehr als im Supermarkt. Nur Gewürze und Tee sind günstiger, weil man keine teure Dose mitbezahlt.
+Billig ist der Einkauf allerdings nicht immer. Fast alle Produkte kommen aus biologischem Anbau und kosten deshalb oft etwas mehr als im Supermarkt. Nur Gewürze und Tee sind günstiger, weil man keine teure Dose mitbezahlt.
 
 Schwierig findet Katrin Oswald etwas anderes: Viele Leute sagen, dass sie die Idee toll finden, kommen aber trotzdem nur ein- oder zweimal. „Man muss den Einkauf planen und die Behälter einpacken. Spontan nach der Arbeit geht das nicht“, weiß sie. Deshalb bietet sie seit einem Jahr einen Lieferdienst an: Ein Mitarbeiter bringt die Bestellung mit dem Lastenfahrrad in Pfandgläsern nach Hause und nimmt die leeren Gläser wieder mit. Inzwischen macht sie damit fast ein Drittel ihres Umsatzes. Einen zweiten Laden möchte sie trotzdem nicht aufmachen: „Ich will meine Kunden persönlich kennen.“`,
       items: [
@@ -85,7 +85,7 @@ vor drei Wochen bin ich in eine {21} Wohnung gezogen und habe bei Ihnen einen In
 
 Seitdem habe ich mehrmals versucht, Ihre Hotline zu erreichen. Jedes Mal musste ich über zwanzig Minuten warten, {24} ich mit jemandem sprechen konnte. Ein Mitarbeiter hat mir dann versprochen, {25} innerhalb von zwei Tagen zurückzurufen. Das ist bis heute nicht passiert.
 
-Ich arbeite oft von zu Hause und bin deshalb {26} eine schnelle Verbindung angewiesen. Im Moment muss ich das Internet {27} Nachbarin benutzen, was mir sehr unangenehm ist. Ich bitte Sie deshalb, mir bis Ende dieser Woche einen neuen Termin {28}. Sollte das nicht möglich sein, {29} ich den Vertrag kündigen und mir einen anderen Anbieter suchen.
+Ich arbeite oft von zu Hause und warte deshalb dringend {26} eine schnelle Verbindung. Im Moment muss ich das Internet {27} Nachbarin benutzen, was mir sehr unangenehm ist. Ich bitte Sie deshalb, mir bis Ende dieser Woche einen neuen Termin {28}. Wenn das nicht möglich ist, {29} ich den Vertrag kündigen und mir einen anderen Anbieter suchen.
 
 Außerdem erwarte ich, dass ich für die Zeit ohne Anschluss {30} Gebühren bezahlen muss.
 
@@ -97,7 +97,7 @@ Tomasz Wieczorek`,
         { options: ['jemand', 'niemand', 'niemanden'], answer: 1, explain: 'По смыслу «никто не пришёл» (leider), нужно подлежащее в Nominativ: niemand. Niemanden — форма Akkusativ.' },
         { options: ['als', 'bis', 'ob'], answer: 1, explain: 'warten, bis … — «ждать, пока (не)»: musste … warten, bis ich mit jemandem sprechen konnte.' },
         { options: ['mich', 'mir', 'sich'], answer: 0, explain: 'jemanden zurückrufen — глагол требует Akkusativ: mich zurückzurufen.' },
-        { options: ['an', 'für', 'auf'], answer: 2, explain: 'Устойчивое сочетание: auf etwas (Akkusativ) angewiesen sein — «зависеть от чего-то, нуждаться в чём-то».' },
+        { options: ['an', 'für', 'auf'], answer: 2, explain: 'Глагол с предлогом: warten auf + Akkusativ — «ждать чего-то».' },
         { options: ['meine', 'meinem', 'meiner'], answer: 2, explain: 'Genitiv женского рода (чей интернет?): das Internet meiner Nachbarin.' },
         { options: ['nennen', 'zu nennen', 'genannt'], answer: 1, explain: 'jemanden bitten, etwas zu tun — после bitten нужен инфинитив с zu: Ich bitte Sie, mir … einen Termin zu nennen.' },
         { options: ['werde', 'wurde', 'worden'], answer: 0, explain: 'Futur I: werde + инфинитив (kündigen) — «я расторгну договор». Wurde — прошедшее время, worden — причастие для Passiv Perfekt.' },

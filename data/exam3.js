@@ -85,16 +85,6 @@ Inzwischen machen 25 Ehrenamtliche bei den „Lesefreunden“ mit, vom Studenten
           explain: 'Решающая фраза: «Hier hört nur Frau Hansen zu, und niemand lacht». Книгу Эмре выбирает сам («darf Emre selbst aussuchen»), по-турецки он говорит только дома.'
         },
         {
-          q: 'Was hat sich bei Emre verändert?',
-          options: [
-            'Er bekommt in der Schule jetzt viel bessere Noten.',
-            'Er ist im Unterricht aktiver als früher.',
-            'Er liest in seiner Klasse inzwischen am besten.'
-          ],
-          answer: 1,
-          explain: 'Учительница заметила, «dass er sich im Unterricht öfter meldet». Оценки же «sind zwar noch nicht viel besser geworden».'
-        },
-        {
           q: 'Der Projektleiter …',
           options: [
             'wünscht sich mehr männliche Helfer.',
@@ -103,6 +93,16 @@ Inzwischen machen 25 Ehrenamtliche bei den „Lesefreunden“ mit, vom Studenten
           ],
           answer: 0,
           explain: '«Besonders freut er sich über Männer, denn bisher sind fast alle Lesefreunde Frauen». Помощников не хватает: он «sucht dringend weitere Helfer».'
+        },
+        {
+          q: 'Was hat sich bei Emre verändert?',
+          options: [
+            'Er bekommt in der Schule jetzt viel bessere Noten.',
+            'Er ist im Unterricht aktiver als früher.',
+            'Er liest in seiner Klasse inzwischen am besten.'
+          ],
+          answer: 1,
+          explain: 'Учительница заметила, «dass er sich im Unterricht öfter meldet». Оценки же «sind zwar noch nicht viel besser geworden».'
         }
       ]
     },
@@ -118,8 +118,8 @@ Inzwischen machen 25 Ehrenamtliche bei den „Lesefreunden“ mit, vom Studenten
           text: 'Volkshochschule Mitte: In nur acht Wochen zum Niveau B1! Unterricht montags bis freitags von 9.00 bis 12.15 Uhr. Kursgebühr 420 Euro. Während des Unterrichts betreuen wir Ihre Kinder ab zwei Jahren kostenlos im Haus. Beratung und Einstufungstest: dienstags 14–17 Uhr, Tel. 0341 / 77 13 40.'
         },
         {
-          title: 'Yoga für Anfänger',
-          text: 'Entspannen Sie nach einem langen Arbeitstag! Neuer Kurs im Studio „Atempause“, immer dienstags von 19.00 bis 20.30 Uhr. Zehn Termine für 95 Euro, Matten und Decken sind vorhanden. Keine Vorkenntnisse nötig. Anmeldung unter www.atempause-yoga.example oder Tel. 0341 / 60 91 22.'
+          title: 'Gitarre für Anfänger',
+          text: 'Spielen Sie Ihre ersten Lieder schon nach wenigen Wochen! Neuer Gruppenkurs in der Musikschule „Allegro“, immer dienstags von 19.00 bis 20.30 Uhr. Zehn Termine für 95 Euro, Instrumente können Sie bei uns leihen. Keine Vorkenntnisse nötig. Anmeldung unter www.allegro-musik.example oder Tel. 0341 / 60 91 22.'
         },
         {
           title: 'Rückenfit am Morgen',
@@ -142,8 +142,8 @@ Inzwischen machen 25 Ehrenamtliche bei den „Lesefreunden“ mit, vom Studenten
           text: 'Wir, zwei Studentinnen und ein Student, vermieten ab sofort ein möbliertes Zimmer (16 m²) in unserer Wohnung in der Nähe der Universität. 380 Euro inklusive Nebenkosten und Internet. Wir vermieten nur an Studierende. Schreib uns: wg-schillerstrasse@mail.example'
         },
         {
-          title: 'Radhaus – Ihre Fahrradwerkstatt',
-          text: 'Wir reparieren Fahrräder aller Marken, auch E-Bikes – in der Regel innerhalb von 24 Stunden. Außerdem bei uns: gebrauchte Räder ab 80 Euro und Zubehör. Geöffnet dienstags bis samstags von 9 bis 18 Uhr. Radhaus, Bergstraße 21, Tel. 0341 / 72 60 15, www.radhaus-werkstatt.example'
+          title: 'Schuhmacherei Albrecht',
+          text: 'Wir reparieren Schuhe und Taschen aller Art – Absätze und Sohlen in der Regel innerhalb von 24 Stunden. Außerdem bei uns: Schuhpflege und neue Schlüssel. Geöffnet dienstags bis samstags von 9 bis 18 Uhr. Bergstraße 21, Tel. 0341 / 72 60 15, www.schuh-albrecht.example'
         },
         {
           title: 'Umzug? Wir packen an!',
@@ -154,8 +154,8 @@ Inzwischen machen 25 Ehrenamtliche bei den „Lesefreunden“ mit, vom Studenten
           text: 'Erzieherin im Ruhestand mit viel Erfahrung betreut Ihr Kind bei Ihnen zu Hause – nachmittags, abends und auch am Wochenende. Ich spiele, bastle und lese gern vor. 12 Euro pro Stunde. Rufen Sie mich einfach an: Renate Vogel, Tel. 0341 / 66 39 52.'
         },
         {
-          title: 'Computerkurs für Einsteiger',
-          text: 'Die Stadtbibliothek zeigt Ihnen Schritt für Schritt, wie man E-Mails schreibt, im Internet sucht und Formulare online ausfüllt. Vier Samstage, jeweils 10 bis 12 Uhr, die Teilnahme ist kostenlos. Computer sind vorhanden. Bitte melden Sie sich vorher an: Tel. 0341 / 12 30 77.'
+          title: 'Besser fotografieren',
+          text: 'Sie haben eine Kamera, aber Ihre Fotos gefallen Ihnen nicht? Der Fotoklub zeigt Ihnen Schritt für Schritt, worauf es bei Licht und Motiv ankommt. Vier Samstage, jeweils 10 bis 12 Uhr, im Bürgerhaus. Die Teilnahme ist kostenlos, die eigene Kamera bitte mitbringen. Bitte melden Sie sich vorher an: Tel. 0341 / 12 30 77.'
         }
       ],
       situations: [
@@ -175,9 +175,9 @@ Inzwischen machen 25 Ehrenamtliche bei den „Lesefreunden“ mit, vom Studenten
           explain: 'В квартире g «Haustiere sind leider nicht erlaubt», а комнату h сдают «nur an Studierende» — брат работает. Подходящего объявления нет.'
         },
         {
-          text: 'Ihre Mutter möchte lernen, wie man E-Mails schreibt und das Internet benutzt. Der Kurs soll nichts kosten.',
+          text: 'Ihre Mutter hat eine Kamera geschenkt bekommen und möchte lernen, wie man gute Bilder macht. Der Kurs soll nichts kosten.',
           answer: 'l',
-          explain: 'Библиотека учит, «wie man E-Mails schreibt, im Internet sucht», и «die Teilnahme ist kostenlos».'
+          explain: 'Фотоклуб показывает, «worauf es bei Licht und Motiv ankommt», и «die Teilnahme ist kostenlos».'
         },
         {
           text: 'Ihr Nachbar ist 67 Jahre alt und hat oft Rückenschmerzen. Er möchte vormittags in einer Gruppe Sport machen.',
@@ -185,14 +185,14 @@ Inzwischen machen 25 Ehrenamtliche bei den „Lesefreunden“ mit, vom Studenten
           explain: '«Gymnastik für einen starken Rücken … ab 60 Jahren», по четвергам «von 8.30 bis 9.30 Uhr» — утром. Йога (c) проходит вечером.'
         },
         {
-          text: 'Die Bremsen an Ihrem Fahrrad funktionieren nicht mehr. Sie brauchen das Rad schnell wieder, weil Sie damit zur Arbeit fahren.',
+          text: 'Ihre besten Schuhe sind kaputt. Sie brauchen sie schon übermorgen wieder, weil Sie auf eine Hochzeit gehen.',
           answer: 'i',
-          explain: 'Мастерская Radhaus ремонтирует велосипеды «in der Regel innerhalb von 24 Stunden».'
+          explain: 'Мастерская чинит обувь «in der Regel innerhalb von 24 Stunden».'
         },
         {
-          text: 'Sie möchten mit Yoga anfangen, haben aber nur am Samstag oder Sonntag Zeit.',
+          text: 'Sie möchten Gitarre spielen lernen, haben aber nur am Samstag oder Sonntag Zeit.',
           answer: 'x',
-          explain: 'Единственный курс йоги (c) идёт «immer dienstags von 19.00 bis 20.30 Uhr», а не в выходные. Подходящего объявления нет.'
+          explain: 'Единственный курс гитары (c) идёт «immer dienstags von 19.00 bis 20.30 Uhr», а не в выходные. Подходящего объявления нет.'
         },
         {
           text: 'Ihre Freundin möchte möglichst schnell das Niveau B1 erreichen. Sie kann aber nur einen Kurs besuchen, zu dem sie ihre dreijährige Tochter mitbringen kann.',
@@ -395,7 +395,7 @@ Ana Souza`,
         },
         {
           v: 'f',
-          context: 'Telefonansage einer Arztpraxis',
+          context: 'Nachricht auf dem Anrufbeantworter',
           script: `Guten Tag, Herr Costa, hier ist die Volkshochschule. Sie haben sich für unseren Kochkurs am Mittwochabend angemeldet. Leider ist die Kursleiterin krank, und der erste Abend kann nicht stattfinden. Wir beginnen deshalb nicht am siebten, sondern erst am vierzehnten Oktober. Die Uhrzeit, der Raum und der Preis bleiben gleich. Falls Ihnen das nicht passt, rufen Sie uns bitte an.`,
           statement: 'Der Kochkurs fängt eine Woche später an.',
           answer: true,
@@ -408,7 +408,9 @@ Ana Souza`,
   /* ─────────────────────────── SCHREIBEN ─────────────────────────── */
   schreiben: {
     situation: 'Sie haben eine Ferienwohnung gebucht und von der Vermieterin, Frau Lindner, folgende E-Mail erhalten:',
-    letter: `Liebe Gäste,
+    letter: `Lindau, 8. Juli
+
+Liebe Gäste,
 
 vielen Dank für Ihre Buchung! Ich freue mich, dass Sie im August zwei Wochen in unserer Ferienwohnung „Seeblick“ am Bodensee verbringen möchten.
 
@@ -465,7 +467,7 @@ Anna Kowalska`
       partnerText: {
         who: 'Markus Petersen, 45, Abteilungsleiter',
         v: 'm',
-        text: `Ich halte nicht viel vom Homeoffice. Im letzten Jahr habe ich es einige Monate lang versucht, aber zu Hause gibt es zu viele Dinge, die mich ablenken: die Wäsche, der Kühlschrank, die Nachbarn. Außerdem fehlen mir die Kollegen. Im Büro bespricht man ein Problem in fünf Minuten beim Kaffee, online braucht man dafür einen Termin und eine halbe Stunde. Und abends konnte ich nicht mehr richtig abschalten, weil der Laptop immer im Wohnzimmer stand.`
+        text: `Er ist 45 Jahre alt und Abteilungsleiter. Er hält nicht viel vom Homeoffice. Im letzten Jahr hat er es einige Monate lang versucht, aber zu Hause gibt es für ihn zu viele Dinge, die ihn ablenken: die Wäsche, der Kühlschrank, die Nachbarn. Außerdem fehlen ihm die Kollegen. Er sagt, im Büro bespricht man ein Problem in fünf Minuten beim Kaffee, online braucht man dafür einen Termin und eine halbe Stunde. Und abends konnte er nicht mehr richtig abschalten, weil der Laptop immer im Wohnzimmer stand.`
       },
       questions: [
         'Was sagt die Person in Ihrem Text über das Thema?',
@@ -493,7 +495,7 @@ Ich kann Frau Krüger gut verstehen. Meiner Meinung nach ist es ein großer Vort
         { v: 'f', t: 'Einverstanden. Und was bringen wir ihm mit? Ich habe an Blumen gedacht, aber vielleicht hast du eine bessere Idee.' },
         { v: 'f', t: 'Pavel verpasst ja gerade viel im Unterricht. Sollen wir ihm die Arbeitsblätter und die Hausaufgaben mitbringen, oder ist das zu viel für ihn?' },
         { v: 'f', t: 'Vielleicht möchten die anderen aus dem Kurs auch mitkommen oder wenigstens eine Karte unterschreiben. Wer von uns sagt ihnen Bescheid?' },
-        { v: 'f', t: 'Sehr gut. Dann fasse ich noch einmal zusammen: Wir besuchen Pavel zusammen im Krankenhaus, bringen ihm eine Kleinigkeit und die Unterlagen aus dem Kurs mit und bleiben nicht zu lange, damit er sich ausruhen kann. Ist das so in Ordnung für dich?' }
+        { v: 'f', t: 'Sehr gut. Dann fasse ich noch einmal zusammen: Wir besuchen Pavel zusammen im Krankenhaus, bringen ihm eine Kleinigkeit mit und bleiben nicht zu lange, damit er sich ausruhen kann. Ist das so in Ordnung für dich?' }
       ],
       model: `A: Hast du gehört, dass Pavel im Krankenhaus liegt? Wollen wir ihn zusammen besuchen?
 B: Ja, gern. Wann hast du Zeit?

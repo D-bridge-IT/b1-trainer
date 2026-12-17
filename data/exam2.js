@@ -111,7 +111,7 @@ Die Zahlen zeigen, dass sich das Projekt lohnt. Im ersten Jahr wurden die Räder
       ads: [
         {
           title: 'Deutsch am Abend (B2)',
-          text: 'Sie haben B1 bestanden und wollen weiterlernen? Unser B2-Kurs findet montags und mittwochs von 18.30 bis 20.00 Uhr statt. Dauer: 12 Wochen, Preis: 180 Euro. Kleine Gruppen mit höchstens zwölf Personen. Volkshochschule Lindenau-Mitte, Anmeldung unter 0351 / 555 01 42 oder www.vhs-lindenau-mitte.de'
+          text: 'Sie haben B1 bestanden und wollen weiterlernen? Unser B2-Kurs findet montags und mittwochs von 18.30 bis 20.00 Uhr statt. Dauer: 12 Wochen, Preis: 180 Euro. Kleine Gruppen mit höchstens zwölf Personen. Volkshochschule Lindenau-Mitte, Anmeldung unter 0351 / 555 01 42 oder www.vhs-lindenau.example'
         },
         {
           title: 'Deutsch intensiv (B2)',
@@ -119,7 +119,7 @@ Die Zahlen zeigen, dass sich das Projekt lohnt. Im ersten Jahr wurden die Räder
         },
         {
           title: 'Umzüge Blitz',
-          text: 'Wir packen, tragen und fahren für Sie! Privat- und Büroumzüge in der ganzen Region, auch am Wochenende. Auf Wunsch bauen unsere Mitarbeiter Ihre Möbel ab und wieder auf. Kostenloses Angebot nach Besichtigung. Rufen Sie an: 0351 / 555 02 10, www.umzuege-blitz-lindenau.de'
+          text: 'Wir packen, tragen und fahren für Sie! Privat- und Büroumzüge in der ganzen Region, auch am Wochenende. Auf Wunsch bauen unsere Mitarbeiter Ihre Möbel ab und wieder auf. Kostenloses Angebot nach Besichtigung. Rufen Sie an: 0351 / 555 02 10, www.umzuege-blitz.example'
         },
         {
           title: 'Transporter günstig mieten',
@@ -127,7 +127,7 @@ Die Zahlen zeigen, dass sich das Projekt lohnt. Im ersten Jahr wurden die Räder
         },
         {
           title: 'Aushilfe im Café gesucht',
-          text: 'Das Café Seeblick sucht ab sofort freundliche Aushilfen für den Service, samstags und sonntags von 10 bis 18 Uhr. Erfahrung ist nicht nötig, Studierende sind willkommen. Wir zahlen 14 Euro pro Stunde plus Trinkgeld. Bewerbung an: jobs@cafe-seeblick-lindenau.de'
+          text: 'Das Café Seeblick sucht ab sofort freundliche Aushilfen für den Service, samstags und sonntags von 10 bis 18 Uhr. Erfahrung ist nicht nötig, Studierende sind willkommen. Wir zahlen 14 Euro pro Stunde plus Trinkgeld. Bewerbung an: jobs@cafe-seeblick.example'
         },
         {
           title: 'Verkäufer/in in Vollzeit',
@@ -139,7 +139,7 @@ Die Zahlen zeigen, dass sich das Projekt lohnt. Im ersten Jahr wurden die Räder
         },
         {
           title: 'Yoga für Anfänger',
-          text: 'Entspannen Sie nach einem langen Arbeitstag! Neuer Kurs für Anfänger, immer dienstags von 19.00 bis 20.30 Uhr im Studio Balance. Zehn Termine kosten 95 Euro, die erste Stunde ist kostenlos zum Ausprobieren. Anmeldung: www.studio-balance-lindenau.de'
+          text: 'Entspannen Sie nach einem langen Arbeitstag! Neuer Kurs für Anfänger, immer dienstags von 19.00 bis 20.30 Uhr im Studio Balance. Zehn Termine kosten 95 Euro, die erste Stunde ist kostenlos zum Ausprobieren. Anmeldung: www.studio-balance.example'
         },
         {
           title: 'Schwimmen lernen',
@@ -285,7 +285,7 @@ Tomasz Nowak`,
     teil2: {
       text: `Sehr geehrte Frau Lindner,
 
-im Internet habe ich Ihre Anzeige gelesen und interessiere mich sehr {31} Ihre Ferienwohnung am Bodensee. Meine Familie und ich möchten im August zwei Wochen Urlaub machen, {32} wir uns einmal richtig erholen können.
+im Internet habe ich Ihre Anzeige {31} eine Ferienwohnung am Bodensee gesehen, und sie gefällt uns sehr. Meine Familie und ich möchten im August zwei Wochen Urlaub machen, {32} wir uns einmal richtig erholen können.
 
 Bevor ich buche, habe ich noch einige Fragen. Ich habe gelesen, {33} die Wohnung zwei Schlafzimmer hat. Wir sind aber zu fünft. Gibt es vielleicht ein zusätzliches Bett, {34} wir im Wohnzimmer aufstellen könnten? Außerdem möchte ich gern wissen, {35} wir unseren Hund mitbringen dürfen. Er ist klein und sehr ruhig.
 
@@ -298,7 +298,7 @@ Elena Petrova`,
       words: ['als', 'auf', 'bis', 'damit', 'das', 'dass', 'denn', 'für', 'mit', 'ob', 'sich', 'um', 'uns', 'vom', 'von'],
       answers: ['h', 'd', 'f', 'e', 'j', 'i', 'n', 'm', 'c', 'o'],
       explains: [
-        '«sich interessieren für» + Akkusativ: «interessiere mich für Ihre Ferienwohnung».',
+        '«Anzeige für etwas» + Akkusativ: «Ihre Anzeige für eine Ferienwohnung». «mit» и «von» требуют Dativ, поэтому с «eine» не подходят.',
         'Придаточное цели с подлежащим «wir» и глаголом в конце: «damit wir uns … erholen können». «denn» не подходит — после него глагол стоит на втором месте.',
         'После «Ich habe gelesen» идёт придаточное с «dass»: «dass die Wohnung zwei Schlafzimmer hat».',
         'Относительное местоимение к «ein Bett» (neutrum, Akkusativ): «ein Bett, das wir … aufstellen könnten».',
@@ -448,7 +448,7 @@ Elena Petrova`,
       texts: [
         {
           v: 'f',
-          context: 'Durchsage am Bahnhof',
+          context: 'Durchsage im Zoo',
           script: `Liebe Besucherinnen und Besucher, ein Hinweis zu unserem Programm: Die Pinguine bekommen ihr Futter heute nicht wie gewohnt um drei, sondern erst um halb vier, weil vorher noch die Tierärztin kommt. Danach beantwortet unser Tierpfleger gern Ihre Fragen. Bei den Elefanten bleibt alles wie geplant. Unser Zoo ist heute bis 18 Uhr geöffnet. Wir wünschen Ihnen noch einen schönen Nachmittag.`,
           statement: 'Die Fütterung der Pinguine fällt heute aus.',
           answer: false,
@@ -464,7 +464,7 @@ Elena Petrova`,
         },
         {
           v: 'f',
-          context: 'Telefonansage einer Arztpraxis',
+          context: 'Nachricht auf dem Anrufbeantworter',
           script: `Guten Tag, Frau Demir, hier ist Optik Sander. Ihre neue Brille ist heute gekommen. Sie können sie ab morgen bei uns abholen. Wir haben montags bis freitags von neun bis halb sieben geöffnet und samstags von zehn bis vierzehn Uhr. Bitte planen Sie ungefähr zehn Minuten ein, damit wir die Brille richtig anpassen können. Einen Termin brauchen Sie dafür nicht. Auf Wiederhören!`,
           statement: 'Frau Demir kann ihre Brille auch am Wochenende abholen.',
           answer: true,
@@ -493,7 +493,9 @@ Elena Petrova`,
   /* ============================ SCHREIBEN ============================ */
   schreiben: {
     situation: 'Sie haben von Ihrem Freund Markus folgende E-Mail erhalten:',
-    letter: `Hallo,
+    letter: `Hamburg, 10. Mai
+
+Hallo,
 
 wie geht es dir? Wir haben uns ja wirklich lange nicht gesehen! Stell dir vor: Ich habe nächsten Monat ein paar Tage frei und möchte dich endlich in deiner Stadt besuchen. Am liebsten würde ich an einem Wochenende kommen, von Freitag bis Sonntag. An welchem Wochenende hast du Zeit?
 
@@ -553,7 +555,7 @@ Alex`
       partnerText: {
         who: 'Daniel Brückner, 27 Jahre, Lkw-Fahrer',
         v: 'm',
-        text: `Ich bin den ganzen Tag unterwegs und habe mittags höchstens zwanzig Minuten Pause. Da bleibt mir nur die Raststätte oder ein Schnellrestaurant. Ehrlich gesagt schmeckt mir das auch: Ein Burger mit Pommes macht satt und kostet nicht viel. Abends bin ich zu müde, um noch lange in der Küche zu stehen. Ich finde, man sollte das Thema nicht so ernst nehmen. Ich mache zweimal pro Woche Sport, und mein Arzt sagt, dass ich völlig gesund bin.`
+        text: `Er ist 27 Jahre alt und Lkw-Fahrer. Er erzählt, dass er den ganzen Tag unterwegs ist und mittags höchstens zwanzig Minuten Pause hat. Da bleibt ihm nur die Raststätte oder ein Schnellrestaurant. Das schmeckt ihm aber auch: Ein Burger mit Pommes macht satt und kostet nicht viel. Abends ist er zu müde, um noch lange in der Küche zu stehen. Er findet, man sollte das Thema nicht so ernst nehmen. Er macht zweimal pro Woche Sport, und sein Arzt sagt, dass er völlig gesund ist.`
       },
       questions: [
         'Wie oft essen Sie selbst Fast Food, und warum?',
@@ -582,7 +584,7 @@ Ich bin fast der gleichen Meinung. Ich koche auch gern selbst, am liebsten mit v
         { v: 'f', t: 'Wie kommen wir am besten dorthin? Mit dem Zug gibt es ein günstiges Gruppenticket, aber vielleicht haben ja einige Leute aus dem Kurs ein Auto. Was finden Sie praktischer?' },
         { v: 'f', t: 'Dann müssen wir noch über das Essen sprechen. Sollen wir ein Picknick machen, zu dem jeder etwas mitbringt, oder gehen wir lieber zusammen in ein Restaurant?' },
         { v: 'f', t: 'Was denken Sie, wie viel darf der Ausflug pro Person kosten? Nicht alle im Kurs haben viel Geld. Und wer sammelt das Geld ein?' },
-        { v: 'f', t: 'Prima, dann fasse ich noch einmal zusammen: Wir wissen jetzt, wohin wir fahren, wann wir uns treffen und was jeder mitbringt. Ich informiere morgen den Kurs und unsere Lehrerin. Könnten Sie sich bitte um die Fahrkarten kümmern?' }
+        { v: 'f', t: 'Prima, dann fasse ich noch einmal zusammen: Wir wissen jetzt, wohin wir fahren, wann wir uns treffen und was wir essen. Ich informiere morgen den Kurs und unsere Lehrerin. Könnten Sie sich bitte um die Fahrkarten kümmern?' }
       ],
       model: `A: Wir sollen den Ausflug für unseren Kurs planen. Hast du schon eine Idee, wohin wir fahren könnten?
 B: Ich würde gern an den Waldsee fahren. Dort kann man spazieren gehen und Boote mieten.
