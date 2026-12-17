@@ -72,12 +72,12 @@ function viewModule(mod) {
   const b = bests(); let body;
   if (mod === 'schreiben' || mod === 'sprechen') {
     const k = mod === 'schreiben' ? 'w' : 'sp', r = mod === 'schreiben' ? 'w' : 's';
-    body = `<div class="list">${EXAMS.map(e => `<a class="card rowlink" href="#/${r}/${e.id}"><div><b>${esc(e.title)}</b><span class="muted">${esc(mod === 'schreiben' ? e.schreiben.points.join(' · ') : e.sprechen.teil2.topic + ' · ' + e.sprechen.teil3.points.length + ' пунктов для планирования')}</span></div>${badge(b[e.id + ':' + k])}</a>`).join('')}</div>`;
+    body = `<div class="list">${EXAMS.map(e => `<a class="card rowlink" href="#/${r}/${e.id}"><div><b>${esc(e.title)}</b><span class="muted">${esc(mod === 'schreiben' ? e.schreiben.points.join(' · ') : e.sprechen.teil2.topic)}</span></div>${badge(b[e.id + ':' + k])}</a>`).join('')}</div>`;
   } else {
     body = EXAMS.map(e => `<div class="card"><h3>${esc(e.title)}</h3><div class="partrow">${PARTS.filter(p => p.mod === mod).map(p => `<a class="partbtn" href="#/p/${e.id}/${p.id}"><b>${p.name.split(' · ')[1]}</b><span class="muted">${p.n} заданий</span>${badge(b[e.id + ':' + p.id])}</a>`).join('')}</div></div>`).join('');
   }
   const tips = {
-    lesen: 'Teil 1: сначала заголовки, потом тексты — ищите главную мысль, а не совпадение слов. Teil 2: ответы идут по порядку текста. Teil 3: подчёркивайте ключевые условия (день, цена, возраст) — объявление должно подходить по всем.',
+    lesen: 'Teil 1: сначала заголовки, потом тексты — ищите главную мысль, а не совпадение слов. Teil 2: вопросы не всегда идут по порядку текста — ищите нужное место по ключевым словам. Teil 3: подчёркивайте ключевые условия (день, цена, возраст) — объявление должно подходить по всем.',
     sprachbausteine: 'Смотрите на слова вокруг пропуска: какой падеж требует предлог, где стоит глагол (придаточное?), какое окончание у прилагательного. На оба текста на экзамене стоит тратить не больше 15–20 минут.',
     hoeren: 'До прослушивания прочитайте утверждения и отметьте ключевые слова. В Teil 1 запись звучит один раз — отвечайте сразу. Ловушки: в утверждении те же слова, что и в записи, но с отрицанием или другой деталью.',
     schreiben: 'Обязательно: дата, обращение, вступление, все 4 пункта (по 2–3 предложения), заключение, прощание. Выберите логичный порядок пунктов. Оставьте 5 минут на проверку окончаний и порядка слов.',
@@ -133,12 +133,12 @@ function viewWrite(exId) {
 function viewSpeak(exId) {
   const ex = getExam(exId);
   newCtx({ ex, rates: { p: {} } });
-  ctx.onRate = () => { const sc = speakScore(ctx.rates.p); $('#pScore').innerHTML = sc == null ? 'Отметьте все четыре критерия' : `Mündliche Prüfung: <b>≈ ${fmtPts(sc)} / 75</b> · ${sc >= 45 ? 'проходной уровень ✓' : 'ниже 60 %'}`; if (sc != null) saveBest(ex.id, 'sp', sc / 75); };
+  ctx.onRate = () => { const sc = speakScore(ctx.rates.p); $('#pScore').innerHTML = sc == null ? 'Оцените все три части по четырём критериям' : `Mündliche Prüfung: <b>≈ ${fmtPts(sc)} / 75</b> · ${sc >= 45 ? 'проходной уровень ✓' : 'ниже 60 %'}`; if (sc != null) saveBest(ex.id, 'sp', sc / 75); };
   setView(`${crumbs(['Модули', '#/train'], ['Mündliche Prüfung', '#/train/sprechen'], [ex.title])}<h1>🗣️ Mündliche Prüfung</h1>
-    <p class="lead">Устный экзамен проходит в паре с другим кандидатом и длится около 15 минут; перед ним даётся 20 минут на подготовку (можно делать заметки, но читать с листа нельзя).</p>${voiceNote()}
+    <p class="lead">Устный экзамен обычно проходит в паре с другим кандидатом и длится около 15 минут; перед ним даётся 20 минут на подготовку (можно делать заметки, но читать с листа нельзя).</p>${voiceNote()}
     ${Rec.supported ? '' : '<div class="note warn">Запись голоса в этом браузере недоступна — отвечайте вслух без записи.</div>'}
     ${speakHTML(ex)}
-    <div class="card"><h3>Самооценка</h3><p class="muted">Прослушайте свои записи, сравните с образцами и оцените себя по четырём критериям telc. Оценка приблизительная.</p>${ratingHTML(P_CRIT, ctx.rates.p, 'p')}<div class="scoreline" id="pScore">Отметьте все четыре критерия</div></div>
+    <div class="card"><h3>Самооценка</h3><p class="muted">Прослушайте свои записи, сравните с образцами и оцените каждую часть по четырём критериям telc. Баллы за буквы — официальные, но сама оценка ваша, поэтому результат приблизительный.</p>${speakRatingHTML(ctx.rates.p)}<div class="scoreline" id="pScore">Оцените все три части по четырём критериям</div></div>
     <div class="actionbar"><a class="btn ghost" href="#/phrases">Фразы для устной части</a><a class="btn primary" href="#/train/sprechen">К списку заданий</a></div>`);
   afterRender();
 }
@@ -148,7 +148,7 @@ const STEPS = {
   lesen: { title: 'Leseverstehen und Sprachbausteine', min: 90, parts: ['l1', 'l2', 'l3', 's1', 's2'], next: 'hoeren', n: 1,
     ru: 'Чтение (3 части) и грамматика (2 части) — общий блок на 90 минут. Между частями можно свободно переходить. Совет: на Sprachbausteine оставьте не больше 20 минут.' },
   hoeren: { title: 'Hörverstehen', min: 30, parts: ['h1', 'h2', 'h3'], next: 'schreiben', n: 2,
-    ru: 'Аудирование, около 30 минут. Как на экзамене: в Teil 1 каждая запись звучит один раз, в Teil 2 и 3 — два раза. Остановить или перемотать запись нельзя. Проверьте звук и наденьте наушники.' },
+    ru: 'Аудирование, около 30 минут. Как на экзамене: в Teil 1 каждая запись звучит один раз, в Teil 2 и 3 — два раза. Перед Teil 1 даётся 30 секунд на чтение утверждений, перед Teil 2 — минута. Остановить или перемотать запись нельзя. Проверьте звук и наденьте наушники.' },
   schreiben: { title: 'Schriftlicher Ausdruck', min: 30, next: 'oral', n: 3,
     ru: 'Письмо: 30 минут на ответ по четырём пунктам. Словарём пользоваться нельзя.' }
 };
@@ -171,6 +171,17 @@ function startTick(onEnd) {
   const f = () => { const t = $('#timer'); if (!S || !S.deadline) return; const left = (S.deadline - Date.now()) / 1000; if (t) { t.textContent = '⏱ ' + fmtTime(left); t.classList.toggle('low', left < 300); } if (left <= 0) { clearInterval(tickT); toast('Время раздела истекло'); onEnd(); } };
   f(); tickT = setInterval(f, 1000);
 }
+// Время на чтение заданий перед записью (как на экзамене): пока оно идёт, слушать нельзя
+let readT = null;
+function readPause(p) {
+  clearInterval(readT); if (!p.read) return;
+  S.read = S.read || {}; if (!S.read[p.id]) { S.read[p.id] = Date.now() + p.read * 1000; saveS(); }
+  const end = S.read[p.id]; if (end <= Date.now()) return;
+  const el = document.createElement('div'); el.className = 'note readnote'; el.innerHTML = '<p><span>📖 Время на чтение заданий:</span></p><div class="rt"></div>';
+  $('.parthead').after(el); ctx.hold = true; refreshPlayers();
+  const c = ctx, f = () => { const left = Math.ceil((end - Date.now()) / 1000); if (ctx !== c || !el.isConnected) return clearInterval(readT); if (left <= 0) { clearInterval(readT); c.hold = false; el.remove(); return refreshPlayers(); } $('.rt', el).textContent = fmtTime(left); };
+  f(); readT = setInterval(f, 250);
+}
 function nextStep() { TTS.stop(); Rec.cancel(); clearInterval(tickT); const st = STEPS[S.step]; S.step = st ? st.next : S.step; S.phase = 'intro'; S.deadline = null; saveS(); drawExam(); }
 function drawExam(keep) {
   const ex = getExam(S.examId), st = STEPS[S.step];
@@ -191,7 +202,7 @@ function drawExam(keep) {
       <div class="parthead"><h2>${p.name}</h2><p class="de-instr">${p.instr}</p></div>
       ${renderPart(ex, S.part)}
       <div class="actionbar stick">${i > 0 ? `<button class="btn" data-act="tab" data-p="${st.parts[i - 1]}">← ${PART[st.parts[i - 1]].short}</button>` : '<span></span>'}${i < st.parts.length - 1 ? `<button class="btn primary" data-act="tab" data-p="${st.parts[i + 1]}">${PART[st.parts[i + 1]].short} →</button>` : `<button class="btn primary" data-act="finishStep">Сдать раздел ✓</button>`}</div>`, keep);
-    afterRender(); return startTick(nextStep);
+    afterRender(); readPause(p); return startTick(nextStep);
   }
   if (S.step === 'schreiben') {
     newCtx({ ex, exam: true });
@@ -227,11 +238,11 @@ function drawExam(keep) {
     newCtx({ ex, rates: { w: S.wRate, p: S.pRate } });
     ctx.aiText = () => aiPrompt(ex, S.text);
     const ready = () => writeScore(S.wRate) != null && (!S.oral || speakScore(S.pRate) != null);
-    ctx.onRate = () => { saveS(); const w = writeScore(S.wRate); $('#wScore').innerHTML = w == null ? 'Отметьте все три критерия' : `Schreiben: <b>${w} / 45</b>`; const ps = $('#pScore'); if (ps) { const sc = speakScore(S.pRate); ps.innerHTML = sc == null ? 'Отметьте все четыре критерия' : `Mündliche Prüfung: <b>≈ ${fmtPts(sc)} / 75</b>`; } $('#fin').disabled = !ready(); };
+    ctx.onRate = () => { saveS(); const w = writeScore(S.wRate); $('#wScore').innerHTML = w == null ? 'Отметьте все три критерия' : `Schreiben: <b>${w} / 45</b>`; const ps = $('#pScore'); if (ps) { const sc = speakScore(S.pRate); ps.innerHTML = sc == null ? 'Оцените все три части по четырём критериям' : `Mündliche Prüfung: <b>≈ ${fmtPts(sc)} / 75</b>`; } $('#fin').disabled = !ready(); };
     A.finish = () => { const r = computeResult(S); const h = store.get('history', []); h.unshift(r); store.set('history', h.slice(0, 30)); store.del('session'); S = null; location.hash = '#/result/' + r.id; };
     setView(`<h1>Оценка письма${S.oral ? ' и устной части' : ''}</h1><p class="lead">Чтение, грамматика и аудирование проверены автоматически. Письмо${S.oral ? ' и устную часть' : ''} на экзамене оценивают люди — оцените себя по тем же критериям, сверяясь с образцом.</p>
       ${writeEvalHTML(ex, S.text, S.wRate)}
-      ${S.oral ? `<div class="card"><h3>Устная часть — самооценка</h3>${ratingHTML(P_CRIT, S.pRate, 'p')}<div class="scoreline" id="pScore">Отметьте все четыре критерия</div></div>` : ''}
+      ${S.oral ? `<div class="card"><h3>Устная часть — самооценка</h3>${speakRatingHTML(S.pRate)}<div class="scoreline" id="pScore">Оцените все три части по четырём критериям</div></div>` : ''}
       <div class="actionbar"><span></span><button class="btn primary lg" id="fin" data-act="finish"${ready() ? '' : ' disabled'}>Показать результат экзамена</button></div>`);
   }
 }
@@ -361,15 +372,15 @@ function viewInfo() {
   <div class="card tablewrap"><table class="tbl"><thead><tr><th>Часть</th><th>Что нужно сделать</th><th>Время</th><th>Баллы</th></tr></thead><tbody>
     <tr><td><b>Leseverstehen</b></td><td>Teil 1: 5 текстов — 10 заголовков (5×5)<br>Teil 2: текст и 5 вопросов a/b/c (5×5)<br>Teil 3: 10 ситуаций — 12 объявлений (10×2,5)</td><td rowspan="2">90 мин</td><td>75</td></tr>
     <tr><td><b>Sprachbausteine</b></td><td>Teil 1: 10 пропусков, выбор из трёх (10×1,5)<br>Teil 2: 10 пропусков, 15 слов (10×1,5)</td><td>30</td></tr>
-    <tr><td><b>Hörverstehen</b></td><td>Teil 1: 5 высказываний, 1 раз (5×5)<br>Teil 2: интервью, 2 раза (10×2,5)<br>Teil 3: 5 объявлений, 2 раза (5×5)</td><td>≈ 30 мин</td><td>75</td></tr>
-    <tr><td><b>Schriftlicher Ausdruck</b></td><td>Письмо / e-mail по 4 пунктам</td><td>30 мин</td><td>45</td></tr>
+    <tr><td><b>Hörverstehen</b></td><td>Teil 1: мнения 5 человек, 1 раз (5×5)<br>Teil 2: интервью, 2 раза (10×2,5)<br>Teil 3: 5 объявлений, 2 раза (5×5)</td><td>≈ 30 мин</td><td>75</td></tr>
+    <tr><td><b>Schriftlicher Ausdruck</b></td><td>Ответ на письмо по 4 пунктам</td><td>30 мин</td><td>45</td></tr>
     <tr class="sum"><td colspan="2"><b>Письменный экзамен</b> — для сдачи нужно 135</td><td>≈ 150 мин</td><td>225</td></tr>
     <tr><td><b>Mündliche Prüfung</b></td><td>Teil 1: знакомство (15)<br>Teil 2: разговор на тему (30)<br>Teil 3: совместное планирование (30)</td><td>20 мин подготовка + ≈ 15 мин</td><td>75</td></tr>
     <tr class="sum"><td colspan="2"><b>Устный экзамен</b> — для сдачи нужно 45</td><td></td><td>75</td></tr>
     <tr class="sum"><td colspan="3"><b>Всего</b></td><td>300</td></tr></tbody></table></div>
   <div class="grid two">
-    <div class="card"><h3>Как сдать</h3><p>Нужно набрать <b>60 %</b> отдельно в письменной (135 из 225) и в устной части (45 из 75). Если одна из частей не сдана, её можно пересдать отдельно до конца следующего календарного года.</p><p><b>Оценки:</b> 270–300 sehr gut · 240–269,5 gut · 210–239,5 befriedigend · 180–209,5 ausreichend.</p></div>
-    <div class="card"><h3>Важно на экзамене</h3><ul class="ul"><li>Ответы переносятся в бланк (Antwortbogen) — оставьте на это 5 минут.</li><li>Словари, телефоны и переводчики запрещены.</li><li>За неверный ответ баллы не снимают — не оставляйте пустых полей.</li><li>В устной части важнее живой диалог, чем идеальная грамматика.</li></ul></div>
+    <div class="card"><h3>Как сдать</h3><p>Нужно набрать <b>60 %</b> отдельно в письменной (135 из 225) и в устной части (45 из 75). Если одна из частей не сдана, её можно пересдать отдельно в течение 12 месяцев — только целиком письменную или устную; о такой пересдаче нужно сказать при записи. Весь экзамен можно сдавать сколько угодно раз.</p><p><b>Оценки:</b> 270–300 sehr gut · 240–269,5 gut · 210–239,5 befriedigend · 180–209,5 ausreichend.</p></div>
+    <div class="card"><h3>Важно на экзамене</h3><ul class="ul"><li>Засчитываются только ответы в бланке (Antwortbogen) — отмечайте их сразу, отдельного времени на перенос нет.</li><li>Письменный экзамен идёт без перерыва: чтение и грамматика, затем аудирование, затем письмо.</li><li>Словари, телефоны и переводчики запрещены.</li><li>За неверный ответ баллы не снимают — не оставляйте пустых полей.</li><li>В устной части важнее живой диалог, чем идеальная грамматика.</li></ul></div>
     <div class="card"><h3>План подготовки</h3><ul class="ul"><li><b>Каждый день 20–30 минут:</b> одна тема грамматики + 25 слов.</li><li><b>3 раза в неделю:</b> одна часть Lesen и одна Hören.</li><li><b>Раз в неделю:</b> письмо на время (30 минут) и устная часть с записью.</li><li><b>За 2 недели до экзамена:</b> полная симуляция каждого варианта.</li></ul></div>
     <div class="card"><h3>Настройки звука</h3><p><label>Скорость речи: <select data-act="rate" class="sel"><option value="0.8"${TTS.rate === 0.8 ? ' selected' : ''}>медленнее</option><option value="0.9"${TTS.rate === 0.9 ? ' selected' : ''}>экзаменационная</option><option value="1"${TTS.rate === 1 ? ' selected' : ''}>быстрее</option></select></label></p><p><button class="btn sm" data-act="testVoice">🔊 Проверить звук</button></p><p class="muted">Все тексты для аудирования, реплики партнёра, слова и фразы записаны заранее шестью разными немецкими дикторами (нейронные голоса) и звучат одинаково на любом устройстве.</p>${voiceNote()}</div>
   </div>

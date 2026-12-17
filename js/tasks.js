@@ -2,28 +2,28 @@
 /* ===== Структура экзамена telc Deutsch B1 ===== */
 const PARTS = [
   { id: 'l1', mod: 'lesen', sec: 'lesen', name: 'Leseverstehen · Teil 1', short: 'Lesen 1', from: 1, n: 5, pts: 5, ref: 'Überschriften',
-    instr: 'Lesen Sie zuerst die zehn Überschriften. Lesen Sie dann die fünf Texte und entscheiden Sie, welche Überschrift (a–j) am besten zu welchem Text (1–5) passt.',
+    instr: 'Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen.',
     ru: 'Глобальное понимание: к каждому из 5 текстов подберите один из 10 заголовков. 5 заголовков лишние.' },
   { id: 'l2', mod: 'lesen', sec: 'lesen', name: 'Leseverstehen · Teil 2', short: 'Lesen 2', from: 6, n: 5, pts: 5, ref: 'Text',
-    instr: 'Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig?',
-    ru: 'Детальное понимание: один длинный текст и 5 вопросов с выбором a/b/c. Вопросы идут в порядке текста.' },
+    instr: 'Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig? Die Aufgaben stehen nicht immer in der gleichen Reihenfolge wie die Informationen im Text.',
+    ru: 'Детальное понимание: один длинный текст и 5 вопросов с выбором a/b/c. Вопросы не всегда идут в порядке текста.' },
   { id: 'l3', mod: 'lesen', sec: 'lesen', name: 'Leseverstehen · Teil 3', short: 'Lesen 3', from: 11, n: 10, pts: 2.5, ref: 'Anzeigen',
-    instr: 'Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal verwenden. Wenn Sie zu einer Situation keine Anzeige finden, wählen Sie x.',
+    instr: 'Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x.',
     ru: 'Выборочное понимание: 10 ситуаций и 12 объявлений. Каждое объявление используется один раз; если подходящего нет — отметьте x.' },
   { id: 's1', mod: 'sprachbausteine', sec: 'sb', name: 'Sprachbausteine · Teil 1', short: 'Sprachb. 1', from: 21, n: 10, pts: 1.5,
-    instr: 'Lesen Sie den Text und entscheiden Sie, welches Wort (a, b oder c) in die Lücken 21–30 passt.',
+    instr: 'Lesen Sie den Text und schließen Sie die Lücken 21–30. Welche Lösung (a, b oder c) ist jeweils richtig?',
     ru: 'Грамматика: письмо с 10 пропусками, для каждого выберите один из трёх вариантов.' },
   { id: 's2', mod: 'sprachbausteine', sec: 'sb', name: 'Sprachbausteine · Teil 2', short: 'Sprachb. 2', from: 31, n: 10, pts: 1.5, ref: 'Wörter',
-    instr: 'Lesen Sie den Text und entscheiden Sie, welches Wort aus dem Kasten (a–o) in die Lücken 31–40 passt. Sie können jedes Wort nur einmal verwenden. Nicht alle Wörter passen in den Text.',
+    instr: 'Lesen Sie den Text und schließen Sie die Lücken 31–40. Benutzen Sie die Wörter a–o. Jedes Wort passt nur einmal.',
     ru: 'Лексика и грамматика: 10 пропусков и 15 слов. Каждое слово — один раз, 5 слов лишние.' },
-  { id: 'h1', mod: 'hoeren', sec: 'hoeren', name: 'Hörverstehen · Teil 1', short: 'Hören 1', from: 41, n: 5, pts: 5, plays: 1,
-    instr: 'Sie hören fünf kurze Texte. Sie hören jeden Text nur einmal. Entscheiden Sie, ob die Aussagen 41–45 richtig oder falsch sind.',
-    ru: 'Глобальное понимание: 5 коротких высказываний на одну тему. Каждое звучит только ОДИН раз.' },
-  { id: 'h2', mod: 'hoeren', sec: 'hoeren', name: 'Hörverstehen · Teil 2', short: 'Hören 2', from: 46, n: 10, pts: 2.5, plays: 2,
-    instr: 'Sie hören ein Gespräch. Sie hören das Gespräch zweimal. Entscheiden Sie, ob die Aussagen 46–55 richtig oder falsch sind. Lesen Sie zuerst die Aussagen.',
-    ru: 'Детальное понимание: интервью звучит ДВА раза, 10 утверждений richtig/falsch. Сначала прочитайте утверждения.' },
+  { id: 'h1', mod: 'hoeren', sec: 'hoeren', name: 'Hörverstehen · Teil 1', short: 'Hören 1', from: 41, n: 5, pts: 5, plays: 1, read: 30,
+    instr: 'Sie hören die Meinungen von fünf Personen. Sie hören die Meinungen nur einmal. Entscheiden Sie beim Hören, ob die Aussagen 41–45 richtig (+) oder falsch (–) sind. Lesen Sie zuerst die Aufgaben 41–45. Sie haben dazu 30 Sekunden Zeit.',
+    ru: 'Глобальное понимание: мнения пяти человек на одну тему. Каждое звучит только ОДИН раз, перед началом — 30 секунд на чтение утверждений.' },
+  { id: 'h2', mod: 'hoeren', sec: 'hoeren', name: 'Hörverstehen · Teil 2', short: 'Hören 2', from: 46, n: 10, pts: 2.5, plays: 2, read: 60,
+    instr: 'Sie hören ein Gespräch. Sie hören das Gespräch zweimal. Entscheiden Sie beim Hören, ob die Aussagen 46–55 richtig (+) oder falsch (–) sind. Lesen Sie zuerst die Aufgaben 46–55. Sie haben dazu eine Minute Zeit.',
+    ru: 'Детальное понимание: интервью звучит ДВА раза, 10 утверждений richtig/falsch. Перед началом — 1 минута на чтение утверждений.' },
   { id: 'h3', mod: 'hoeren', sec: 'hoeren', name: 'Hörverstehen · Teil 3', short: 'Hören 3', from: 56, n: 5, pts: 5, plays: 2,
-    instr: 'Sie hören fünf kurze Texte. Sie hören jeden Text zweimal. Entscheiden Sie, ob die Aussagen 56–60 richtig oder falsch sind.',
+    instr: 'Sie hören fünf kurze Texte. Sie hören die Texte zweimal. Entscheiden Sie beim Hören, ob die Aussagen 56–60 richtig (+) oder falsch (–) sind.',
     ru: 'Выборочное понимание: 5 объявлений и сообщений, каждое звучит ДВА раза.' }
 ];
 const PART = Object.fromEntries(PARTS.map(p => [p.id, p]));
@@ -95,7 +95,7 @@ function refreshPlayers() {
     if (playing) { b.innerHTML = ctx.exam ? '🔊 Идёт запись…' : '⏹ Стоп'; b.disabled = !!ctx.exam; }
     else if (ctx.exam) {
       const left = a.max - used;
-      b.innerHTML = left > 0 ? '▶ Слушать' : '✓ Прослушано'; b.disabled = left <= 0 || !!TTS.playingId;
+      b.innerHTML = left > 0 ? '▶ Слушать' : '✓ Прослушано'; b.disabled = left <= 0 || !!TTS.playingId || !!ctx.hold;
       $('.plays', el).textContent = left > 0 ? `осталось: ${left} из ${a.max}` : '';
     } else { b.innerHTML = '▶ Слушать'; b.disabled = false; }
   });
@@ -116,7 +116,7 @@ function transcript(segs) {
   if (!ctx.rv) return '';
   return `<details class="script"><summary>Транскрипт</summary>${segs.map(s => `<p${segs.length > 1 ? ` class="turn ${s.v}"` : ''}>${esc(s.t)}</p>`).join('')}</details>`;
 }
-const RF = [['r', 'f'], ['Richtig', 'Falsch']];
+const RF = [['r', 'f'], ['Richtig (+)', 'Falsch (–)']];
 
 /* ===== Рендер частей ===== */
 const R = {
@@ -185,8 +185,8 @@ function markUsedWords() {
 
 /* ===== Schreiben ===== */
 const W_CRIT = [
-  { id: 'I', name: 'Inhalt', ru: 'Содержание: раскрыты ли все 4 пункта (Leitpunkte)',
-    lv: ['Все 4 пункта раскрыты понятно и по существу', '3 пункта раскрыты хорошо (или 4, но кратко)', 'Раскрыты только 2 пункта', 'Раскрыт 1 пункт или текст не по теме'] },
+  { id: 'I', name: 'Berücksichtigung der Leitpunkte', ru: 'Содержание: сколько из 4 пунктов (Leitpunkte) раскрыто по существу',
+    lv: ['Раскрыты все 4 пункта', 'Раскрыты 3 пункта', 'Раскрыты 2 пункта', 'Раскрыт 1 пункт или ни одного'] },
   { id: 'II', name: 'Kommunikative Gestaltung', ru: 'Оформление: обращение, вступление, связность, заключение, подходящий тон (du / Sie)',
     lv: ['Письмо связное, есть всё: дата, обращение, вступление, заключение, прощание; тон выдержан', 'В целом связно, чего-то одного не хватает', 'Мало связок, структура письма соблюдена слабо', 'Набор отдельных предложений, не похоже на письмо'] },
   { id: 'III', name: 'Formale Richtigkeit', ru: 'Грамотность: грамматика, порядок слов, орфография',
@@ -205,7 +205,7 @@ function writeTaskHTML(ex) {
 function writeChecks(text) {
   const t = text || '', n = words(t), head = t.slice(0, 200), tail = t.slice(-220);
   return [
-    [n >= 90, `Объём: ${n} слов`, n >= 90 ? 'достаточно' : 'ориентир — около 100–120 слов'],
+    [n >= 90, `Объём: ${n} слов`, n >= 90 ? 'достаточно' : 'ориентир — около 100–120 слов (официального минимума нет)'],
     [/\d{1,2}\.\s?(\d{1,2}\.|(Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember))/i.test(head), 'Место и дата', 'например: Köln, 18.11.2026'],
     [/(Liebe[rs]?|Hallo|Hi|Sehr geehrte[rs]?|Guten Tag)\s/i.test(head), 'Обращение (Anrede)', 'Liebe … / Lieber … / Sehr geehrte Frau …'],
     [/(Grüße|Gruß|Grüßen|Bis bald|Dein[e]?\s|Ihr[e]?\s)/.test(tail), 'Прощание и подпись', 'Viele Grüße / Mit freundlichen Grüßen'],
@@ -221,13 +221,13 @@ function writeEvalHTML(ex, text, rate) {
     <ul class="checks">${checks.map(c => `<li class="${c[0] ? 'ok' : 'no'}"><b>${c[0] ? '✓' : '!'}</b> ${c[1]} <span class="muted">— ${c[2]}</span></li>`).join('')}</ul>
     <button type="button" class="btn ghost sm" data-act="copyAI">📋 Скопировать запрос для проверки в ИИ-чате</button></div>
   <details class="card model" open><summary><b>Образец ответа (Musterlösung)</b></summary><div class="prose mail">${paras(ex.schreiben.model)}</div></details>
-  <div class="card"><h3>Оцените письмо по критериям telc</h3><p class="muted">Экзаменаторы ставят A–D по трём критериям (A = 5, B = 3, C = 1, D = 0 баллов), сумма умножается на 3. Сравните свой текст с образцом и оцените честно. Если критерий I или III оценён на D, всё письмо получает 0.</p>
+  <div class="card"><h3>Оцените письмо по критериям telc</h3><p class="muted">Экзаменаторы ставят A–D по трём критериям (A = 5, B = 3, C = 1, D = 0 баллов), сумма умножается на 3. Сравните свой текст с образцом и оцените честно. Если критерий I или III оценён на D, всё письмо получает 0. На экзамене за богатый язык и объём могут добавить до 2 дополнительных баллов, если нет ни одной C или D; тренажёр их не считает.</p>
     ${ratingHTML(W_CRIT, rate, 'w')}
     <div class="scoreline" id="wScore">${sc == null ? 'Отметьте все три критерия' : `Schreiben: <b>${sc} / 45</b>`}</div></div>`;
 }
 function aiPrompt(ex, text) {
   const w = ex.schreiben;
-  return `Du bist telc-Prüfer für Deutsch B1. Bewerte meinen Brief nach den telc-Kriterien I Inhalt, II Kommunikative Gestaltung, III Formale Richtigkeit (jeweils A, B, C oder D), nenne die Punktzahl von 45, korrigiere alle Fehler und erkläre sie kurz auf Russisch.\n\nAufgabe: ${w.situation}\n${w.letter}\n\n${w.task}\nLeitpunkte: ${w.points.join('; ')}\n\nMein Brief:\n${text}`;
+  return `Du bist telc-Prüfer für Deutsch B1. Bewerte meinen Brief nach den telc-Kriterien I Berücksichtigung der Leitpunkte, II Kommunikative Gestaltung, III Formale Richtigkeit (jeweils A, B, C oder D), nenne die Punktzahl von 45, korrigiere alle Fehler und erkläre sie kurz auf Russisch.\n\nAufgabe: ${w.situation}\n${w.letter}\n\n${w.task}\nLeitpunkte: ${w.points.join('; ')}\n\nMein Brief:\n${text}`;
 }
 
 /* ===== Sprechen ===== */
@@ -237,10 +237,16 @@ const P_CRIT = [
   { key: 'c', name: 'Formale Richtigkeit', ru: 'Грамматика', lv: ['Ошибок мало', 'Ошибки есть, но понимание не страдает', 'Ошибки мешают пониманию', 'Почти непонятно'] },
   { key: 'd', name: 'Aussprache und Intonation', ru: 'Произношение и интонация', lv: ['Произношение чёткое', 'Заметный акцент, но всё понятно', 'Местами трудно понять', 'Понять очень трудно'] }
 ];
+// Официальные баллы: каждая часть оценивается отдельно; Teil 2 и 3 стоят вдвое дороже Teil 1
+const SP_TEILE = [['1', 'Teil 1', 1], ['2', 'Teil 2', 2], ['3', 'Teil 3', 2]];
+const SP_PTS = { a: { A: 4, B: 3, C: 1, D: 0 }, d: { A: 3, B: 2, C: 1, D: 0 } };
+const spPts = (key, l) => (SP_PTS[key] || SP_PTS.a)[l];
 function speakScore(rate) {
-  if (!rate || P_CRIT.some(c => !rate[c.key])) return null;
-  const f = { A: 1, B: 0.7, C: 0.4, D: 0 };
-  return Math.round(P_CRIT.reduce((s, c) => s + f[rate[c.key]], 0) / 4 * 75 * 2) / 2;
+  if (!rate || SP_TEILE.some(t => P_CRIT.some(c => !rate[c.key + t[0]]))) return null;
+  return SP_TEILE.reduce((s, t) => s + P_CRIT.reduce((q, c) => q + spPts(c.key, rate[c.key + t[0]]), 0) * t[2], 0);
+}
+function speakRatingHTML(rate) {
+  return P_CRIT.map(c => `<div class="crit"><div class="crit-h"><b>${c.name}</b><span class="muted">${c.ru}</span></div><ul class="lvkey">${LV.map((l, i) => `<li><b>${l}</b><span>${c.lv[i]}</span></li>`).join('')}</ul>${SP_TEILE.map(t => `<div class="lvrow"><span>${t[1]}</span><div class="lvls" data-rate="p" data-crit="${c.key + t[0]}">${LV.map(l => `<button type="button" class="lvl${rate[c.key + t[0]] === l ? ' on' : ''}" data-v="${l}" aria-label="${t[1]}: ${l}"><b>${l}</b><small>${spPts(c.key, l) * t[2]}</small></button>`).join('')}</div></div>`).join('')}</div>`).join('');
 }
 function sayBtn(id, segs, label) {
   ctx.audio[id] = { segs, max: Infinity };
@@ -254,7 +260,7 @@ function speakHTML(ex, only) {
   const show = k => !only || only === k;
   let h = '';
   if (show('t1')) h += `<section class="card sp"><h3>Teil 1 · Kontaktaufnahme <span class="tag">≈ 3 Min · 15 баллов</span></h3>
-    <p class="de-instr">Sie möchten Ihre Gesprächspartnerin / Ihren Gesprächspartner kennenlernen. Unterhalten Sie sich: Name, Herkunft, Wohnort, Familie, Beruf, Sprachen, Freizeit.</p>
+    <p class="de-instr">Sie möchten Ihre Gesprächspartnerin / Ihren Gesprächspartner kennenlernen. Unterhalten Sie sich über: Name, Herkunft, Wohnen, Familie, wo Sie Deutsch gelernt haben, Schule / Studium / Beruf, Sprachen. Mögliche Zusatzthemen: Wochenende, Hobbys.</p>
     <p class="hint">Партнёр задаёт вопросы — нажмите ▶, выслушайте и ответьте вслух 2–3 предложениями. Потом задайте встречный вопрос («Und Sie?»).</p>
     ${p.teil1.questions.map((q, i) => sayBtn('p1-' + i, [{ v: 'f', t: q }], `Вопрос ${i + 1} — показать текст`)).join('')}
     ${recorderHTML('t1')}
