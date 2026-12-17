@@ -43,7 +43,7 @@ function viewHome() {
     <div><span class="eyebrow">Zertifikat Deutsch · уровень B1</span>
       <h1>Подготовка к экзамену telc Deutsch B1</h1>
       <p>Полная симуляция экзамена с таймером и подсчётом баллов, тренировка каждого модуля, грамматика, словарь и готовые фразы — всё в одном месте, бесплатно и без регистрации.</p>
-      <div class="row"><a class="btn primary lg" href="#/exam">${S ? 'Продолжить экзамен' : 'Пройти экзамен'}</a><a class="btn lg" href="#/train">Тренировать по модулям</a></div>
+      <div class="row"><a class="btn primary lg" href="#/exam">${S ? 'Продолжить экзамен' : 'Пройти экзамен'}</a><a class="btn lg" href="#/train">Тренировать по модулям</a><a class="btn lg" href="https://d-bridge-it.github.io/b2-trainer/">B2 Trainer →</a></div>
     </div>
     ${ring(readiness(), 'готовность')}
   </section>
@@ -308,7 +308,7 @@ function viewGrammar() {
     ${TR.grammar.map(t => `<a class="card rowlink" href="#/grammar/${t.id}"><div><b>${esc(t.title)}</b><span class="muted"><span data-t>${esc(t.titleRu)}</span> · <span>${t.questions.length} вопросов</span></span></div>${badge(g[t.id])}</a>`).join('')}</div>`);
 }
 function viewGrammarTopic(id) {
-  const mix = id === 'mix', t = mix ? { id: 'mix', title: 'Микс', titleRu: '15 случайных вопросов' } : TR.grammar.find(x => x.id === id);
+  const mix = id === 'mix', t = mix ? { id: 'mix', title: 'Mix', titleRu: '15 случайных вопросов' } : TR.grammar.find(x => x.id === id);
   if (!t) return viewGrammar();
   const head = `${crumbs(['Грамматика', '#/grammar'], [t.title])}`;
   const start = () => runQuiz({
@@ -334,7 +334,7 @@ function viewVocabTopic(id, mode) {
   A.sayWord = el => TTS.say(el.dataset.t.split('|'));
   if (mode === 'test') {
     const qs = shuffle(t.words).slice(0, 12).map(w => { const opts = shuffle([w, ...shuffle(t.words.filter(x => x !== w)).slice(0, 3)]); return { q: w.de, options: opts.map(o => o.ru), answer: opts.indexOf(w), explain: w.ex }; });
-    return runQuiz({ head: head + `<h1>${esc(t.title)} — тест</h1>`, qs, backHref: '#/vocab/' + t.id, backLabel: 'К теме' });
+    return runQuiz({ head: head + `<h1>${esc(t.title)} — Test</h1>`, qs, backHref: '#/vocab/' + t.id, backLabel: 'К теме' });
   }
   if (mode === 'cards') {
     const k = vknown(); k[t.id] = k[t.id] || {};
